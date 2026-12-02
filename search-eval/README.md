@@ -71,7 +71,7 @@ collect → build_pool → fetch_docs / make_passages_sql → build_passages →
 
 ### API 키 없이 다시 낼 수 있는 수치
 
-커밋된 원본 응답, 판정, 사람 채점으로 표의 수치를 다시 낼 수 있습니다. 아래 명령은 Python 3.13.18에서 실행해 확인했습니다. **레포 루트에서** 실행합니다. 스크립트가 `search-eval/runs/...` 상대 경로를 쓰기 때문입니다. `RUN_ID` 기본값이 스크립트마다 달라(`2026-08-22b`, `2026-08-22c`, 실행 날짜) 항상 `RUN_ID=2026-08-22c`를 붙입니다.
+커밋된 원본 응답, 판정, 사람 채점으로 표의 수치를 다시 낼 수 있습니다. 아래 명령은 Python 3.13.18에서 실행해 확인했습니다. **레포 루트에서** 실행합니다. 스크립트가 `search-eval/runs/...` 상대 경로를 쓰기 때문입니다. 수집 계열 스크립트(`collect.py`, `build_pool.py`, `fetch_docs.py`)는 `RUN_ID` 기본값이 실행 날짜라, 헷갈리지 않게 모든 명령에 `RUN_ID=2026-08-22c`를 붙입니다.
 
 ```bash
 python3 -m unittest discover -s search-eval -p 'test_*.py'   # 테스트 88개, 네트워크 없음
@@ -105,7 +105,7 @@ python3 -c "import json; r=[json.loads(l) for l in open('search-eval/runs/2026-0
 읽을 때 주의할 점:
 
 - `judgments.jsonl`에는 본판정(trial 1) 950행과 재판정(trial 2) 190행이 함께 있습니다. `judgments_meta.json`과 `--reverify` 출력은 둘을 합친 값(1,140건, $19.74, 인용 2,162/2,240)입니다. 표의 수치는 trial 1만 씁니다.
-- 스윕의 95% CI는 `sweep.py`가 출력하지 않습니다. 질의별 NDCG@10을 `score.py`의 `paired_bootstrap`(seed 20260822, B=10,000)에 넣으면 [−0.0049, +0.0748]입니다. `results/2026-08-22-sweep.md`에는 상한이 +0.0764로 적혀 있는데, 별도로 계산한 값이라 조금 다릅니다. 하한과 결론은 같습니다.
+- 스윕의 95% CI는 `sweep.py`가 출력하지 않고, 질의별 NDCG@10을 `score.py`의 `paired_bootstrap`(seed 20260822, B=10,000)에 넣어 계산했습니다.
 
 ### 외부에서 다시 할 수 없는 단계
 

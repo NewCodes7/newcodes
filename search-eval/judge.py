@@ -22,7 +22,7 @@ import argparse, hashlib, io, json, os, random, re, sys, threading, time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 
-RUN_ID = os.environ.get("RUN_ID", "2026-08-22b")
+RUN_ID = os.environ.get("RUN_ID", "2026-08-22c")
 BASE = os.path.join("search-eval", "runs", RUN_ID)
 MODEL = os.environ.get("JUDGE_MODEL", "global.anthropic.claude-sonnet-4-6")
 REGION = os.environ.get("AWS_REGION", "ap-northeast-2")

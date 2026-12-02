@@ -20,7 +20,7 @@
 
 사용:
   python3 search-eval/sample_human_anchor.py                    # 표본 + 시트 생성
-  python3 search-eval/sample_human_anchor.py --report runs/2026-08-22c/human.jsonl
+  python3 search-eval/sample_human_anchor.py --report search-eval/runs/2026-08-22c/human.jsonl
 """
 import argparse, html, importlib.util, io, json, os, pathlib, random, statistics as st
 from collections import Counter, defaultdict

@@ -19,7 +19,7 @@
 """
 import importlib.util, json, io, os, pathlib, re, sys, datetime
 
-RUN_ID = os.environ.get("RUN_ID", "2026-08-22b")
+RUN_ID = os.environ.get("RUN_ID", "2026-08-22c")
 BASE = os.path.join("search-eval", "runs", RUN_ID)
 
 # DRY_RUN=1 이면 1쿼리 x 10아티클만 담은 passages_dryrun.sql 을 만든다.

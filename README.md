@@ -112,6 +112,11 @@ PostgreSQL (pgvector + ParadeDB)
 - 한국어/영어 형태소 분석, 기술 용어 약 1,700개 사전 등록, 유의어 지원
 - 같은 키워드의 동시 요청은 첫 진입자만 계산하고 나머지는 그 결과에 합류 (single-flight)
 
+### 검색 정확도 평가
+- 질의 50개에 대해 하이브리드·BM25 단독·벡터 단독의 상위 10건(합집합 950쌍)을 Claude Sonnet 4.6으로 0~3점 판정하고, 근거 인용 검증·재판정·직접 블라인드 채점 60쌍으로 판정자를 점검
+- NDCG@10 하이브리드 0.851 / 벡터 단독 0.792 / BM25 단독 0.705. 하이브리드 우위는 paired bootstrap 95% CI가 0을 포함하지 않음
+- 방법·결과·재현 명령: [`search-eval/`](search-eval/README.md)
+
 ### AI 답변 (RAG)
 - 질문을 받아 근거 문서를 찾고 답변을 **SSE로 스트리밍**
 - **전처리(쿼리 분해) → 답변 생성** 2단계로 나누고, 전처리는 경량 모델에 맡겨 첫 토큰 지연(TTFT) 단축
@@ -226,7 +231,7 @@ Like / ViewLog / ArticleClickLog   # 좋아요·조회수·유입 로그
 
 ### 서비스 & 코드
 - **서비스**: https://newcodes.net
-- **GitHub**: https://github.com/NewCodes7/small-town
+- **GitHub**: https://github.com/NewCodes7/newcodes
 - **공식 블로그**: https://velog.io/@newcodes7/posts
 
 ### 기술 포스팅
