@@ -64,7 +64,7 @@
 .ring{stroke:var(--bg);stroke-width:2}
 .wt{fill:#ffffff}</style><defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs><rect x="0.5" y="0.5" width="959.0" height="419.0" rx="14" class="bg" />
 <text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >캐시 지도 — 각 캐시가 어떤 단계를 건너뛰게 하나</text>
-<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >Caffeine 로컬 캐시 15종 + 쿼리 임베딩 DB 캐시 · 새 글 크롤링·유의어 변경 시 무효화</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >Caffeine 로컬 캐시 16종 + 쿼리 임베딩 DB 캐시 · 검색·RAG 캐시는 TTL로 갱신, 유의어 변경 시 확장 캐시 비움</text>
 <text x="28.0" y="106.0" font-size="13.5" class="t b" text-anchor="start" >RAG</text>
 <rect x="96.0" y="80.0" width="124.0" height="42.0" rx="10" class="bg" />
 <text x="158.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >질문</text>
@@ -75,7 +75,7 @@
 <text x="434.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >쿼리 임베딩</text>
 <line x1="359.0" y1="101.0" x2="369.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="510.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
-<text x="572.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >하이브리드 검색</text>
+<text x="572.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >근거 글 검색</text>
 <line x1="497.0" y1="101.0" x2="507.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="648.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
 <text x="710.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >청크 조회</text>
@@ -85,27 +85,27 @@
 <line x1="773.0" y1="101.0" x2="783.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="240.0" y="132.0" width="664.0" height="24.0" rx="12" class="tint-gray" />
 <text x="252.0" y="148.0" font-size="11.5" class="t sb" text-anchor="start" >ragAnswer — hit면 저장된 답변을 SSE로 재생</text>
-<text x="892.0" y="148.0" font-size="11" class="t2" text-anchor="end" >1시간 · 첫 턴만</text>
-<rect x="234.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="296.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >ragPreprocess</text>
-<text x="296.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >6시간</text>
-<rect x="372.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="434.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >쿼리 임베딩</text>
-<text x="434.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >DB 테이블 · 영구</text>
-<rect x="510.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="572.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >ragTopArticles</text>
-<text x="572.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >10분</text>
-<rect x="648.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="710.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >chunkSearchResults</text>
-<text x="710.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >5분</text>
+<text x="892.0" y="148.0" font-size="11.5" class="t2" text-anchor="end" >1시간 · 첫 턴만</text>
+<rect x="229.0" y="164.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="296.0" y="180.0" font-size="11.5" class="t sb" text-anchor="middle" >ragPreprocess</text>
+<text x="296.0" y="195.0" font-size="11.5" class="t2" text-anchor="middle" >6시간</text>
+<rect x="367.0" y="164.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="434.0" y="180.0" font-size="11.5" class="t sb" text-anchor="middle" >쿼리 임베딩</text>
+<text x="434.0" y="195.0" font-size="11.5" class="t2" text-anchor="middle" >DB 테이블 · 영구</text>
+<rect x="505.0" y="164.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="572.0" y="180.0" font-size="11.5" class="t sb" text-anchor="middle" >ragTopArticles</text>
+<text x="572.0" y="195.0" font-size="11.5" class="t2" text-anchor="middle" >10분</text>
+<rect x="643.0" y="164.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="710.0" y="180.0" font-size="11.5" class="t sb" text-anchor="middle" >chunkSearchResults</text>
+<text x="710.0" y="195.0" font-size="11.5" class="t2" text-anchor="middle" >5분</text>
 <text x="28.0" y="276.0" font-size="13.5" class="t b" text-anchor="start" >검색</text>
 <rect x="96.0" y="250.0" width="124.0" height="42.0" rx="10" class="bg" />
 <text x="158.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >검색어</text>
 <rect x="234.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
-<text x="296.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >유의어 확장</text>
+<text x="296.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >쿼리 임베딩</text>
 <line x1="221.0" y1="271.0" x2="231.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="372.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
-<text x="434.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >쿼리 임베딩</text>
+<text x="434.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >유의어 확장</text>
 <line x1="359.0" y1="271.0" x2="369.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="510.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
 <text x="572.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >BM25 ∥ Vector</text>
@@ -118,13 +118,13 @@
 <line x1="773.0" y1="271.0" x2="783.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="240.0" y="302.0" width="526.0" height="24.0" rx="12" class="tint-gray" />
 <text x="252.0" y="318.0" font-size="11.5" class="t sb" text-anchor="start" >hybridCore single-flight — 동시 요청은 합류, 끝나면 결과 캐시</text>
-<text x="754.0" y="318.0" font-size="11" class="t2" text-anchor="end" >5분</text>
-<rect x="234.0" y="334.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="296.0" y="350.0" font-size="10.5" class="t sb" text-anchor="middle" >searchTermExpansion</text>
-<text x="296.0" y="365.0" font-size="10.5" class="t2" text-anchor="middle" >30분</text>
-<rect x="372.0" y="334.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="434.0" y="350.0" font-size="10.5" class="t sb" text-anchor="middle" >쿼리 임베딩</text>
-<text x="434.0" y="365.0" font-size="10.5" class="t2" text-anchor="middle" >DB 테이블 · 영구</text>
-<rect x="510.0" y="334.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
-<text x="572.0" y="350.0" font-size="10.5" class="t sb" text-anchor="middle" >vectorSearchResults</text>
-<text x="572.0" y="365.0" font-size="10.5" class="t2" text-anchor="middle" >5분</text></svg>
+<text x="754.0" y="318.0" font-size="11.5" class="t2" text-anchor="end" >5분</text>
+<rect x="229.0" y="334.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="296.0" y="350.0" font-size="11.5" class="t sb" text-anchor="middle" >쿼리 임베딩</text>
+<text x="296.0" y="365.0" font-size="11.5" class="t2" text-anchor="middle" >DB 테이블 · 영구</text>
+<rect x="367.0" y="334.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="434.0" y="350.0" font-size="11.5" class="t sb" text-anchor="middle" >searchTermExpansion</text>
+<text x="434.0" y="365.0" font-size="11.5" class="t2" text-anchor="middle" >30분</text>
+<rect x="505.0" y="334.0" width="134.0" height="38.0" rx="10" class="tint-gray" />
+<text x="572.0" y="350.0" font-size="11.5" class="t sb" text-anchor="middle" >vectorSearchResults</text>
+<text x="572.0" y="365.0" font-size="11.5" class="t2" text-anchor="middle" >5분</text></svg>

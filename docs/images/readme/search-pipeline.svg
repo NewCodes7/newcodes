@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-labelledby="t d"><title id="t">하이브리드 검색 파이프라인</title><desc id="d">검색어는 유입 제어와 single-flight를 거친 뒤 벡터 경로와 BM25 경로로 나뉘어 병렬 실행되고, cross-scoring과 NSF 융합으로 합쳐진다. DB 커넥션은 짧은 트랜잭션 세 번에만 점유한다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" width="960" height="516" role="img" aria-labelledby="t d"><title id="t">하이브리드 검색 파이프라인</title><desc id="d">검색어는 유입 제어와 single-flight를 거친 뒤 벡터 경로와 BM25 경로로 나뉘어 병렬 실행되고, 반대쪽 점수 보충과 NSF 융합으로 합쳐진다. 트랜잭션을 짧게 쪼개 요청당 커넥션 점유를 430ms에서 195ms로 줄였다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
 @media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
 .bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
 .panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
@@ -62,80 +62,77 @@
 .lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
 .ah-gray{fill:var(--gray)}
 .ring{stroke:var(--bg);stroke-width:2}
-.wt{fill:#ffffff}</style><defs><marker id="ah-aqua" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-aqua"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-blue"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs><rect x="0.5" y="0.5" width="959.0" height="499.0" rx="14" class="bg" />
+.wt{fill:#ffffff}</style><defs><marker id="ah-aqua" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-aqua"/></marker><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah-blue"/></marker><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs><rect x="0.5" y="0.5" width="959.0" height="515.0" rx="14" class="bg" />
 <text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >하이브리드 검색 파이프라인</text>
 <text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >GET /api/search/articles — 벡터 경로를 먼저 띄우고, DB 작업은 임베딩 대기 시간 뒤에 숨긴다</text>
 <rect x="28.0" y="90.0" width="150.0" height="46.0" rx="10" class="bg" />
 <text x="103.0" y="108.2" font-size="13" class="t b" text-anchor="middle" >검색어</text>
 <text x="103.0" y="124.8" font-size="11.5" class="t2" text-anchor="middle" >&quot;kafka 장애 대응&quot;</text>
 <rect x="28.0" y="160.0" width="150.0" height="54.0" rx="10" class="tint-red" />
-<text x="103.0" y="182.6" font-size="13" class="t b" text-anchor="middle" >유입 제어</text>
-<text x="103.0" y="199.2" font-size="11" class="t2" text-anchor="middle" >동시 15 · 초과분 429</text>
+<text x="103.0" y="182.2" font-size="13" class="t b" text-anchor="middle" >유입 제어</text>
+<text x="103.0" y="198.8" font-size="11.5" class="t2" text-anchor="middle" >동시 15 · 초과분 429</text>
 <rect x="28.0" y="238.0" width="150.0" height="66.0" rx="10" class="tint-gray" />
-<text x="103.0" y="258.6" font-size="13" class="t b" text-anchor="middle" >single-flight</text>
-<text x="103.0" y="275.2" font-size="11" class="t2" text-anchor="middle" >같은 키워드 동시 요청은</text>
-<text x="103.0" y="291.1" font-size="11" class="t2" text-anchor="middle" >1회만 계산·합류</text>
+<text x="103.0" y="257.9" font-size="13" class="t b" text-anchor="middle" >single-flight</text>
+<text x="103.0" y="274.5" font-size="11.5" class="t2" text-anchor="middle" >같은 키워드 동시 요청은</text>
+<text x="103.0" y="291.1" font-size="11.5" class="t2" text-anchor="middle" >1회만 계산·합류</text>
 <line x1="103.0" y1="136.0" x2="103.0" y2="157.0" class="ln" marker-end="url(#ah-ink)"/>
 <line x1="103.0" y1="214.0" x2="103.0" y2="235.0" class="ln" marker-end="url(#ah-ink)"/>
-<text x="210.0" y="100.0" font-size="12" class="t2 sb" text-anchor="start" >Vector 경로 · virtual thread</text>
+<text x="210.0" y="100.0" font-size="12" class="t2 sb" text-anchor="start" >Vector 경로 · 별도 스레드</text>
 <text x="210.0" y="236.0" font-size="12" class="t2 sb" text-anchor="start" >BM25 경로 · 요청 스레드</text>
 <rect x="210.0" y="112.0" width="140.0" height="70.0" rx="10" class="tint-aqua" />
-<text x="280.0" y="134.6" font-size="13" class="t b" text-anchor="middle" >쿼리 임베딩</text>
-<text x="280.0" y="151.2" font-size="11" class="t2" text-anchor="middle" >DB 캐시 우선</text>
-<text x="280.0" y="167.1" font-size="11" class="t2" text-anchor="middle" >miss → Clova API</text>
+<text x="280.0" y="133.9" font-size="13" class="t b" text-anchor="middle" >쿼리 임베딩</text>
+<text x="280.0" y="150.5" font-size="11.5" class="t2" text-anchor="middle" >DB 캐시 우선</text>
+<text x="280.0" y="167.1" font-size="11.5" class="t2" text-anchor="middle" >miss → Clova API</text>
 <rect x="368.0" y="112.0" width="140.0" height="70.0" rx="10" class="tint-aqua" />
-<text x="438.0" y="134.6" font-size="13" class="t b" text-anchor="middle" >Stage 1</text>
-<text x="438.0" y="151.2" font-size="11" class="t2" text-anchor="middle" >binary HNSW</text>
-<text x="438.0" y="167.1" font-size="11" class="t2" text-anchor="middle" >후보 200청크</text>
+<text x="438.0" y="133.9" font-size="13" class="t b" text-anchor="middle" >Stage 1</text>
+<text x="438.0" y="150.5" font-size="11.5" class="t2" text-anchor="middle" >binary HNSW</text>
+<text x="438.0" y="167.1" font-size="11.5" class="t2" text-anchor="middle" >후보 200청크</text>
 <line x1="352.0" y1="147.0" x2="365.0" y2="147.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="526.0" y="112.0" width="140.0" height="70.0" rx="10" class="tint-aqua" />
-<text x="596.0" y="134.6" font-size="13" class="t b" text-anchor="middle" >Stage 2</text>
-<text x="596.0" y="151.2" font-size="11" class="t2" text-anchor="middle" >halfvec 코사인 재계산</text>
-<text x="596.0" y="167.1" font-size="11" class="t2" text-anchor="middle" >상위 3청크 평균 ≥ 0.52</text>
+<text x="596.0" y="133.9" font-size="13" class="t b" text-anchor="middle" >Stage 2</text>
+<text x="596.0" y="150.5" font-size="11.5" class="t2" text-anchor="middle" >halfvec 코사인 재계산</text>
+<text x="596.0" y="167.1" font-size="11.5" class="t2" text-anchor="middle" >글별 상위 3청크 평균</text>
 <line x1="510.0" y1="147.0" x2="523.0" y2="147.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="210.0" y="248.0" width="140.0" height="70.0" rx="10" class="tint-blue" />
-<text x="280.0" y="270.6" font-size="13" class="t b" text-anchor="middle" >복잡도 분류</text>
-<text x="280.0" y="287.2" font-size="11" class="t2" text-anchor="middle" >단어 수 1 · 2 · 3+</text>
-<text x="280.0" y="303.1" font-size="11" class="t2" text-anchor="middle" >→ 가중치·제목 부스트</text>
+<text x="280.0" y="269.9" font-size="13" class="t b" text-anchor="middle" >복잡도 분류</text>
+<text x="280.0" y="286.5" font-size="11.5" class="t2" text-anchor="middle" >단어 수 1 · 2 · 3+</text>
+<text x="280.0" y="303.1" font-size="11.5" class="t2" text-anchor="middle" >→ 가중치·제목 부스트</text>
 <rect x="368.0" y="248.0" width="140.0" height="70.0" rx="10" class="tint-blue" />
-<text x="438.0" y="270.6" font-size="13" class="t b" text-anchor="middle" >유의어 확장</text>
-<text x="438.0" y="287.2" font-size="11" class="t2" text-anchor="middle" >TermSynonym</text>
-<text x="438.0" y="303.1" font-size="11" class="t2" text-anchor="middle" >Clova 대기에 겹쳐 숨김</text>
+<text x="438.0" y="269.9" font-size="13" class="t b" text-anchor="middle" >유의어 확장</text>
+<text x="438.0" y="286.5" font-size="11.5" class="t2" text-anchor="middle" >TermSynonym</text>
+<text x="438.0" y="303.1" font-size="11.5" class="t2" text-anchor="middle" >Clova 대기 중 실행</text>
 <line x1="352.0" y1="283.0" x2="365.0" y2="283.0" class="ln" marker-end="url(#ah-ink)"/>
 <rect x="526.0" y="248.0" width="140.0" height="70.0" rx="10" class="tint-blue" />
-<text x="596.0" y="270.6" font-size="13" class="t b" text-anchor="middle" >ParadeDB BM25</text>
-<text x="596.0" y="287.2" font-size="11" class="t2" text-anchor="middle" >제목^부스트 OR 본문</text>
-<text x="596.0" y="303.1" font-size="11" class="t2" text-anchor="middle" >상위 100건</text>
+<text x="596.0" y="269.9" font-size="13" class="t b" text-anchor="middle" >ParadeDB BM25</text>
+<text x="596.0" y="286.5" font-size="11.5" class="t2" text-anchor="middle" >제목^부스트 OR 본문</text>
+<text x="596.0" y="303.1" font-size="11.5" class="t2" text-anchor="middle" >상위 100건</text>
 <line x1="510.0" y1="283.0" x2="523.0" y2="283.0" class="ln" marker-end="url(#ah-ink)"/>
 <path d="M178,271 H196 V147.0 H207" class="ln" marker-end="url(#ah-ink)"/>
 <path d="M196,271 V283.0 H207" class="ln" marker-end="url(#ah-ink)"/>
-<rect x="214.0" y="190.0" width="93.4" height="20.0" rx="10.0" class="tint-aqua" />
-<text x="260.7" y="204.0" font-size="11" class="t sb" text-anchor="middle" >① 가장 먼저 시작</text>
-<rect x="372.0" y="326.0" width="117.0" height="20.0" rx="10.0" class="tint-blue" />
-<text x="430.5" y="340.0" font-size="11" class="t sb" text-anchor="middle" >② 임베딩 대기 중 실행</text>
+<rect x="214.0" y="190.0" width="97.0" height="20.0" rx="10.0" class="tint-aqua" />
+<text x="262.5" y="204.1" font-size="11.5" class="t sb" text-anchor="middle" >① 가장 먼저 시작</text>
+<rect x="372.0" y="326.0" width="121.6" height="20.0" rx="10.0" class="tint-blue" />
+<text x="432.8" y="340.1" font-size="11.5" class="t sb" text-anchor="middle" >② 임베딩 대기 중 실행</text>
 <rect x="698.0" y="100.0" width="234.0" height="76.0" rx="10" class="tint-orange" />
-<text x="815.0" y="125.8" font-size="13.5" class="t b" text-anchor="middle" >Cross-scoring</text>
-<text x="815.0" y="143.0" font-size="11" class="t2" text-anchor="middle" >한쪽에만 잡힌 글에 반대쪽 점수 보충</text>
-<text x="815.0" y="158.9" font-size="11" class="t2" text-anchor="middle" >Stage 1 후보 점수 재활용</text>
+<text x="815.0" y="125.0" font-size="13.5" class="t b" text-anchor="middle" >점수 보충 (cross-scoring)</text>
+<text x="815.0" y="142.3" font-size="11.5" class="t2" text-anchor="middle" >한쪽 경로에만 잡힌 글에</text>
+<text x="815.0" y="158.9" font-size="11.5" class="t2" text-anchor="middle" >반대쪽 점수를 DB에서 계산</text>
 <rect x="698.0" y="196.0" width="234.0" height="62.0" rx="10" class="tint-orange" />
-<text x="815.0" y="222.7" font-size="13.5" class="t b" text-anchor="middle" >NSF 융합</text>
-<text x="815.0" y="240.0" font-size="11" class="t2" text-anchor="middle" >min-max 정규화 → 가중합 ÷ 가중치 합</text>
+<text x="815.0" y="222.4" font-size="13.5" class="t b" text-anchor="middle" >NSF 융합</text>
+<text x="815.0" y="239.6" font-size="11.5" class="t2" text-anchor="middle" >min-max 정규화 → 가중합 ÷ 가중치 합</text>
 <rect x="698.0" y="278.0" width="234.0" height="62.0" rx="10" class="bg" />
-<text x="815.0" y="304.7" font-size="13.5" class="t b" text-anchor="middle" >정렬 · 페이징</text>
-<text x="815.0" y="322.0" font-size="11" class="t2" text-anchor="middle" >현재 페이지만 로딩 (fetch join)</text>
+<text x="815.0" y="304.4" font-size="13.5" class="t b" text-anchor="middle" >정렬 · 페이징</text>
+<text x="815.0" y="321.6" font-size="11.5" class="t2" text-anchor="middle" >현재 페이지만 로딩 (fetch join)</text>
 <path d="M668,147.0 H695" class="ln-aqua" marker-end="url(#ah-aqua)"/>
 <path d="M668,283.0 H682 V166 H695" class="ln-blue" marker-end="url(#ah-blue)"/>
 <line x1="815.0" y1="176.0" x2="815.0" y2="193.0" class="ln" marker-end="url(#ah-ink)"/>
 <line x1="815.0" y1="258.0" x2="815.0" y2="275.0" class="ln" marker-end="url(#ah-ink)"/>
-<rect x="28.0" y="372.0" width="904.0" height="104.0" rx="12" class="panel" />
-<text x="46.0" y="398.0" font-size="13.5" class="t b" text-anchor="start" >DB 커넥션은 짧은 트랜잭션 3번에만 잡는다 (HikariCP 풀 5)</text>
-<rect x="46.0" y="412.0" width="68.9" height="22.0" rx="11.0" class="tint-aqua" />
-<text x="80.5" y="427.1" font-size="11.5" class="t sb" text-anchor="middle" >트랜잭션 ①</text>
-<text x="122.9" y="428.0" font-size="12" class="t" text-anchor="start" >BM25 본검색</text>
-<rect x="219.0" y="412.0" width="68.9" height="22.0" rx="11.0" class="tint-aqua" />
-<text x="253.4" y="427.1" font-size="11.5" class="t sb" text-anchor="middle" >트랜잭션 ②</text>
-<text x="295.9" y="428.0" font-size="12" class="t" text-anchor="start" >점수 보충 + 삭제 여부 검증</text>
-<rect x="456.8" y="412.0" width="68.9" height="22.0" rx="11.0" class="tint-aqua" />
-<text x="491.2" y="427.1" font-size="11.5" class="t sb" text-anchor="middle" >트랜잭션 ③</text>
-<text x="533.7" y="428.0" font-size="12" class="t" text-anchor="start" >페이지 로딩 + 좋아요</text>
-<text x="46.0" y="458.0" font-size="12" class="t2" text-anchor="start" >트랜잭션 밖: Clova 임베딩 HTTP 대기 · Vector 결과 대기(최대 5초) · NSF 계산 · 로그 기록 — 커넥션을 물고 기다리는 구간을 없앴다</text></svg>
+<rect x="28.0" y="372.0" width="904.0" height="120.0" rx="12" class="panel" />
+<text x="46.0" y="398.0" font-size="13.5" class="t b" text-anchor="start" >커넥션은 짧게 쥐고 바로 놓는다 — 요청당 점유 430 → 195ms (HikariCP 풀 5)</text>
+<rect x="46.0" y="412.0" width="72.3" height="22.0" rx="11.0" class="tint-aqua" />
+<text x="82.2" y="427.1" font-size="11.5" class="t sb" text-anchor="middle" >요청 스레드</text>
+<text x="128.3" y="428.0" font-size="12" class="t" text-anchor="start" >BM25 본검색 → 점수 보충·삭제 검증 → 페이지 로딩, 각각 별도 트랜잭션</text>
+<rect x="46.0" y="440.0" width="72.3" height="22.0" rx="11.0" class="tint-aqua" />
+<text x="82.2" y="455.1" font-size="11.5" class="t sb" text-anchor="middle" >벡터 스레드</text>
+<text x="128.3" y="456.0" font-size="12" class="t" text-anchor="start" >임베딩 캐시 조회 → (Clova HTTP 대기 중엔 커넥션 없음) → 2단계 벡터 쿼리</text>
+<text x="46.0" y="478.0" font-size="12" class="t2" text-anchor="start" >트랜잭션 밖: 외부 HTTP 대기 · 벡터 결과 대기 · NSF 계산 · 로그 기록 — 체크아웃은 약 6회로 늘었지만 한 번에 머무는 시간이 짧아졌다</text></svg>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 362" width="960" height="362" role="img" aria-labelledby="t d"><title id="t">검색 부하 사다리와 동시성 상한 15</title><desc id="d">하이브리드 검색 캐시 미스 부하. VU5 12.85 RPS, VU10 14.33 RPS로 정점, VU15 10.19 RPS, VU20 5.17 RPS. 정점 직후인 15를 동시 실행 상한으로 정했다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="t d"><title id="t">검색 부하 사다리와 동시성 상한 15</title><desc id="d">하이브리드 검색 캐시 미스 부하. VU5 12.85 RPS, VU10 14.33 RPS로 정점, VU15 10.19 RPS, VU20은 앱 호스트가 붕괴해 측정 무효. 정점과 꺾임 구간의 상단인 15를 동시 실행 상한으로 정했다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
 @media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
 .bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
 .panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
@@ -62,52 +62,53 @@
 .lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
 .ah-gray{fill:var(--gray)}
 .ring{stroke:var(--bg);stroke-width:2}
-.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="361.0" rx="14" class="bg" />
+.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="379.0" rx="14" class="bg" />
 <text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >검색 동시성 상한 15 — 처리량이 꺾이는 지점에서 끊는다</text>
-<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >하이브리드 검색 · 캐시 미스 · 2026-08-17 런 R (VU = 동시 가상 사용자)</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >하이브리드 검색 · 캐시 미스 · 2026-08-17 (VU = 동시에 요청하는 가상 사용자 수)</text>
 <line x1="70.0" y1="262.0" x2="520.0" y2="262.0" class="axis"/>
-<text x="62.0" y="266.0" font-size="10.5" class="t2" text-anchor="end" >0</text>
+<text x="62.0" y="266.0" font-size="11.5" class="t2" text-anchor="end" >0</text>
 <line x1="70.0" y1="208.9" x2="520.0" y2="208.9" class="grid"/>
-<text x="62.0" y="212.9" font-size="10.5" class="t2" text-anchor="end" >5</text>
+<text x="62.0" y="212.9" font-size="11.5" class="t2" text-anchor="end" >5</text>
 <line x1="70.0" y1="155.8" x2="520.0" y2="155.8" class="grid"/>
-<text x="62.0" y="159.8" font-size="10.5" class="t2" text-anchor="end" >10</text>
+<text x="62.0" y="159.8" font-size="11.5" class="t2" text-anchor="end" >10</text>
 <line x1="70.0" y1="102.6" x2="520.0" y2="102.6" class="grid"/>
-<text x="62.0" y="106.6" font-size="10.5" class="t2" text-anchor="end" >15</text>
-<text x="30.0" y="82.0" font-size="11" class="t2" text-anchor="start" >RPS</text>
+<text x="62.0" y="106.6" font-size="11.5" class="t2" text-anchor="end" >15</text>
+<text x="30.0" y="82.0" font-size="11.5" class="t2" text-anchor="start" >RPS</text>
 <path d="M114.2,262.0 V129.5 Q114.2,125.5 118.2,125.5 H134.2 Q138.2,125.5 138.2,129.5 V262.0 Z" class="f-blue"/>
 <text x="126.2" y="118.5" font-size="12" class="t sb" text-anchor="middle" >12.85</text>
 <text x="126.2" y="280.0" font-size="12" class="t sb" text-anchor="middle" >VU 5</text>
-<text x="126.2" y="298.0" font-size="11" class="t2" text-anchor="middle" >p95 0.50s</text>
-<text x="126.2" y="314.0" font-size="11" class="t2" text-anchor="middle" >5xx 0</text>
+<text x="126.2" y="298.0" font-size="11.5" class="t2" text-anchor="middle" >p95 0.50s</text>
+<text x="126.2" y="314.0" font-size="11.5" class="t2" text-anchor="middle" >5xx 0</text>
 <path d="M226.8,262.0 V113.7 Q226.8,109.7 230.8,109.7 H246.8 Q250.8,109.7 250.8,113.7 V262.0 Z" class="f-blue"/>
 <text x="238.8" y="102.7" font-size="12" class="t sb" text-anchor="middle" >14.33</text>
 <text x="238.8" y="280.0" font-size="12" class="t sb" text-anchor="middle" >VU 10</text>
-<text x="238.8" y="298.0" font-size="11" class="t2" text-anchor="middle" >p95 0.96s</text>
-<text x="238.8" y="314.0" font-size="11" class="t2" text-anchor="middle" >5xx 5</text>
+<text x="238.8" y="298.0" font-size="11.5" class="t2" text-anchor="middle" >p95 0.96s</text>
+<text x="238.8" y="314.0" font-size="11.5" class="t2" text-anchor="middle" >5xx 5</text>
 <path d="M339.2,262.0 V157.7 Q339.2,153.7 343.2,153.7 H359.2 Q363.2,153.7 363.2,157.7 V262.0 Z" class="f-blue"/>
 <text x="351.2" y="146.7" font-size="12" class="t sb" text-anchor="middle" >10.19</text>
 <text x="351.2" y="280.0" font-size="12" class="t sb" text-anchor="middle" >VU 15</text>
-<text x="351.2" y="298.0" font-size="11" class="t2" text-anchor="middle" >p95 1.54s</text>
-<text x="351.2" y="314.0" font-size="11" class="t2" text-anchor="middle" >5xx 1</text>
+<text x="351.2" y="298.0" font-size="11.5" class="t2" text-anchor="middle" >p95 1.54s</text>
+<text x="351.2" y="314.0" font-size="11.5" class="t2" text-anchor="middle" >5xx 1</text>
 <path d="M451.8,262.0 V211.1 Q451.8,207.1 455.8,207.1 H471.8 Q475.8,207.1 475.8,211.1 V262.0 Z" class="f-gray"/>
 <text x="463.8" y="200.1" font-size="12" class="t sb" text-anchor="middle" >5.17</text>
 <text x="463.8" y="280.0" font-size="12" class="t sb" text-anchor="middle" >VU 20</text>
-<text x="463.8" y="298.0" font-size="11" class="t2" text-anchor="middle" >p95 18.9s</text>
-<text x="463.8" y="314.0" font-size="11" class="t2" text-anchor="middle" >5xx 48</text>
+<text x="463.8" y="298.0" font-size="11.5" class="t2" text-anchor="middle" >p95 18.9s</text>
+<text x="463.8" y="314.0" font-size="11.5" class="t2" text-anchor="middle" >5xx 48</text>
 <line x1="407.5" y1="88.0" x2="407.5" y2="262.0" class="lnd-red"/>
 <text x="413.5" y="98.0" font-size="11.5" class="t b" text-anchor="start" >상한 15</text>
-<text x="413.5" y="114.0" font-size="11" class="t2" text-anchor="start" >초과분 즉시 429</text>
+<text x="413.5" y="114.0" font-size="11.5" class="t2" text-anchor="start" >300ms 대기 후 429</text>
 <text x="568.0" y="104.0" font-size="13" class="t b" text-anchor="start" >왜 15인가</text>
 <circle cx="572.0" cy="128.0" r="3" class="f-blue"/>
 <text x="582.0" y="132.0" font-size="12" class="t sb" text-anchor="start" >VU10에서 14.3 RPS 정점</text>
 <text x="582.0" y="149.0" font-size="11.5" class="t2" text-anchor="start" >VU15부터 처리량이 꺾인다</text>
 <circle cx="572.0" cy="172.0" r="3" class="f-blue"/>
-<text x="582.0" y="176.0" font-size="12" class="t sb" text-anchor="start" >VU20의 5xx는 커넥션 풀 타임아웃</text>
-<text x="582.0" y="193.0" font-size="11.5" class="t2" text-anchor="start" >요청당 커넥션 2 × 20 = 수요 40, 공급 5</text>
+<text x="582.0" y="176.0" font-size="12" class="t sb" text-anchor="start" >VU20은 측정 무효 (회색)</text>
+<text x="582.0" y="193.0" font-size="11.5" class="t2" text-anchor="start" >앱 호스트가 관측 스택과 함께 무너졌다</text>
 <circle cx="572.0" cy="216.0" r="3" class="f-blue"/>
 <text x="582.0" y="220.0" font-size="12" class="t sb" text-anchor="start" >Tomcat은 동시 300건을 받는다</text>
 <text x="582.0" y="237.0" font-size="11.5" class="t2" text-anchor="start" >막지 않으면 풀 앞에 줄이 쌓여 붕괴</text>
 <circle cx="572.0" cy="260.0" r="3" class="f-blue"/>
 <text x="582.0" y="264.0" font-size="12" class="t sb" text-anchor="start" >레이트 리밋이 아닌 동시성 제한</text>
-<text x="582.0" y="281.0" font-size="11.5" class="t2" text-anchor="start" >캐시 히트처럼 싼 요청은 permit을 금방 반납</text>
-<text x="28.0" y="344.0" font-size="11" class="t2" text-anchor="start" >재측정(런 S)에선 VU15 하락이 −6%로 작았다 — 그래서 &#x27;정점~꺾임 구간의 상단&#x27;으로 잡았다</text></svg>
+<text x="582.0" y="281.0" font-size="11.5" class="t2" text-anchor="start" >싼 요청(캐시 히트)은 자리를 금방 비운다</text>
+<text x="28.0" y="342.0" font-size="12" class="t2" text-anchor="start" >15 = 정점(VU10)과 꺾임(VU15) 구간의 상단. 재측정에선 VU15 하락이 −6%로 작았다.</text>
+<text x="28.0" y="361.0" font-size="12" class="t2" text-anchor="start" >임베딩은 mock(고정 ~150ms)이라 절대 RPS가 아니라 처리량이 꺾이는 위치를 본다.</text></svg>

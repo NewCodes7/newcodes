@@ -80,7 +80,7 @@
 <rect x="708.0" y="102.0" width="212.0" height="64.0" rx="10" class="panel" />
 <text x="724.0" y="140.0" font-size="26" class="t b" text-anchor="start" >15.5만</text>
 <text x="814.1" y="139.0" font-size="13" class="t2" text-anchor="start" >임베딩 청크</text>
-<text x="924.0" y="182.0" font-size="11" class="t2" text-anchor="end" >2026-09 기준</text>
+<text x="924.0" y="182.0" font-size="11.5" class="t2" text-anchor="end" >콘텐츠 2026-09 · 청크 2026-08 기준</text>
 <rect x="36.0" y="206.0" width="164.0" height="64.0" rx="10" class="tint-gray" />
 <text x="118.0" y="233.5" font-size="14" class="t b" text-anchor="middle" >크롤링</text>
 <text x="118.0" y="251.4" font-size="11.5" class="t2" text-anchor="middle" >매일 04:00 · robots.txt</text>

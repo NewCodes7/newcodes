@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 352" width="960" height="352" role="img" aria-labelledby="t d"><title id="t">핵심 성과 요약</title><desc id="d">검색 NDCG@10 0.851, 요청당 DB 블록 접근 92% 감소, 커넥션 점유 55% 감소, RAG 동시 스트림 90개에서 p99 TTFT 1.09배, 3배 과부하에도 4.0 RPS 유지, 스트림당 힙 48% 감소.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 352" width="960" height="352" role="img" aria-labelledby="t d"><title id="t">핵심 성과 요약</title><desc id="d">검색 NDCG@10 0.851, 검색 p95 83% 감소, 요청당 DB 페이지 읽기 92% 감소, RAG 동시 상한 45에서 90으로 올려 처리량 2배, 3배 과부하에도 4.0 RPS 유지, 스트림당 힙 48% 감소.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
 @media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
 .bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
 .panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
@@ -67,43 +67,43 @@
 <text x="28.0" y="196.0" font-size="13" class="t2 b" text-anchor="start" >RAG</text>
 <rect x="28.0" y="52.0" width="290.0" height="128.0" rx="12" class="panel" />
 <rect x="28.0" y="68.0" width="4.0" height="96.0" rx="2" class="f-blue" />
-<text x="48.0" y="80.0" font-size="12.5" class="t2 sb" text-anchor="start" >검색 정확도 · NDCG@10</text>
+<text x="48.0" y="80.0" font-size="12.5" class="t2 sb" text-anchor="start" >검색 정확도 (NDCG@10, 1.0 만점)</text>
 <text x="48.0" y="118.0" font-size="32" class="t b" text-anchor="start" >0.851</text>
 <text x="149.0" y="117.0" font-size="14" class="t sb" text-anchor="start" >하이브리드</text>
 <text x="48.0" y="144.0" font-size="12" class="t2" text-anchor="start" >BM25 단독 0.705 · 벡터 단독 0.792</text>
-<text x="48.0" y="162.0" font-size="12" class="t2" text-anchor="start" >50개 쿼리 · LLM 판정 950쌍</text>
+<text x="48.0" y="162.0" font-size="12" class="t2" text-anchor="start" >쿼리 50개 · (쿼리, 글) 950쌍 판정</text>
 <rect x="332.0" y="52.0" width="290.0" height="128.0" rx="12" class="panel" />
 <rect x="332.0" y="68.0" width="4.0" height="96.0" rx="2" class="f-blue" />
-<text x="352.0" y="80.0" font-size="12.5" class="t2 sb" text-anchor="start" >검색 요청당 DB 블록 접근</text>
-<text x="352.0" y="118.0" font-size="32" class="t b" text-anchor="start" >−92%</text>
-<text x="457.1" y="117.0" font-size="14" class="t sb" text-anchor="start" >226K → 17.6K</text>
-<text x="352.0" y="144.0" font-size="12" class="t2" text-anchor="start" >워밍 쿼리 제거 · 유의어 쿼리 재작성</text>
-<text x="352.0" y="162.0" font-size="12" class="t2" text-anchor="start" >같은 부하에서 RPS 2.29 → 5.93</text>
+<text x="352.0" y="80.0" font-size="12.5" class="t2 sb" text-anchor="start" >검색 응답 p95 (동시 5)</text>
+<text x="352.0" y="118.0" font-size="32" class="t b" text-anchor="start" >−83%</text>
+<text x="457.1" y="117.0" font-size="14" class="t sb" text-anchor="start" >3.3s → 0.56s</text>
+<text x="352.0" y="144.0" font-size="12" class="t2" text-anchor="start" >/api/** OSIV off — 커넥션 점유 430 → 195ms</text>
+<text x="352.0" y="162.0" font-size="12" class="t2" text-anchor="start" >같은 부하에서 처리량 5.30 → 11.35 RPS</text>
 <rect x="636.0" y="52.0" width="290.0" height="128.0" rx="12" class="panel" />
 <rect x="636.0" y="68.0" width="4.0" height="96.0" rx="2" class="f-blue" />
-<text x="656.0" y="80.0" font-size="12.5" class="t2 sb" text-anchor="start" >요청당 커넥션 점유</text>
-<text x="656.0" y="118.0" font-size="32" class="t b" text-anchor="start" >−55%</text>
-<text x="761.1" y="117.0" font-size="14" class="t sb" text-anchor="start" >430 → 195ms</text>
-<text x="656.0" y="144.0" font-size="12" class="t2" text-anchor="start" >/api/** OSIV off</text>
-<text x="656.0" y="162.0" font-size="12" class="t2" text-anchor="start" >VU5 p95 3.3s → 0.56s</text>
+<text x="656.0" y="80.0" font-size="12.5" class="t2 sb" text-anchor="start" >요청당 DB 페이지 읽기</text>
+<text x="656.0" y="118.0" font-size="32" class="t b" text-anchor="start" >−92%</text>
+<text x="761.1" y="117.0" font-size="14" class="t sb" text-anchor="start" >226K → 17.6K</text>
+<text x="656.0" y="144.0" font-size="12" class="t2" text-anchor="start" >요청마다 돌던 AI 요약 워밍 쿼리 제거</text>
+<text x="656.0" y="162.0" font-size="12" class="t2" text-anchor="start" >요청당 DB CPU 0.731 → 0.178초</text>
 <rect x="28.0" y="208.0" width="290.0" height="128.0" rx="12" class="panel" />
 <rect x="28.0" y="224.0" width="4.0" height="96.0" rx="2" class="f-violet" />
-<text x="48.0" y="236.0" font-size="12.5" class="t2 sb" text-anchor="start" >RAG 동시 스트림 상한</text>
-<text x="48.0" y="274.0" font-size="32" class="t b" text-anchor="start" >90</text>
-<text x="99.7" y="273.0" font-size="14" class="t sb" text-anchor="start" >p99 TTFT ×1.09</text>
-<text x="48.0" y="300.0" font-size="12" class="t2" text-anchor="start" >무부하 대비 120% 이내 최고 레벨</text>
-<text x="48.0" y="318.0" font-size="12" class="t2" text-anchor="start" >처리량 2.00 → 4.03 RPS · 3회 재현</text>
+<text x="48.0" y="236.0" font-size="12.5" class="t2 sb" text-anchor="start" >RAG 동시 상한 45 → 90</text>
+<text x="48.0" y="274.0" font-size="32" class="t b" text-anchor="start" >×2.0</text>
+<text x="126.6" y="273.0" font-size="14" class="t sb" text-anchor="start" >처리량 2.00 → 4.03 RPS</text>
+<text x="48.0" y="300.0" font-size="12" class="t2" text-anchor="start" >첫 토큰 p99가 기준선 대비 120% 이내</text>
+<text x="48.0" y="318.0" font-size="12" class="t2" text-anchor="start" >p99 통과 판정 3회 재현 (1.01 · 0.97 · 1.09)</text>
 <rect x="332.0" y="208.0" width="290.0" height="128.0" rx="12" class="panel" />
 <rect x="332.0" y="224.0" width="4.0" height="96.0" rx="2" class="f-violet" />
-<text x="352.0" y="236.0" font-size="12.5" class="t2 sb" text-anchor="start" >3배 과부하 셰딩</text>
+<text x="352.0" y="236.0" font-size="12.5" class="t2 sb" text-anchor="start" >3배 과부하에서도</text>
 <text x="352.0" y="274.0" font-size="32" class="t b" text-anchor="start" >4.0 RPS</text>
 <text x="482.4" y="273.0" font-size="14" class="t sb" text-anchor="start" >유지</text>
-<text x="352.0" y="300.0" font-size="12" class="t2" text-anchor="start" >VU 90 → 270에도 처리량 평평 · 재기동 0회</text>
-<text x="352.0" y="318.0" font-size="12" class="t2" text-anchor="start" >리미터 없을 땐 VU140에서 502 38,543건</text>
+<text x="352.0" y="300.0" font-size="12" class="t2" text-anchor="start" >동시 90 → 270에도 처리량 평평 · 재기동 0회</text>
+<text x="352.0" y="318.0" font-size="12" class="t2" text-anchor="start" >리미터 없을 땐 동시 140에서 완료 0건</text>
 <rect x="636.0" y="208.0" width="290.0" height="128.0" rx="12" class="panel" />
 <rect x="636.0" y="224.0" width="4.0" height="96.0" rx="2" class="f-violet" />
 <text x="656.0" y="236.0" font-size="12.5" class="t2 sb" text-anchor="start" >스트림당 힙</text>
 <text x="656.0" y="274.0" font-size="32" class="t b" text-anchor="start" >−48%</text>
 <text x="761.1" y="273.0" font-size="14" class="t sb" text-anchor="start" >3.60 → 1.87MB</text>
 <text x="656.0" y="300.0" font-size="12" class="t2" text-anchor="start" >SDK 디코더 버퍼 2MiB → 32KiB 교체</text>
-<text x="656.0" y="318.0" font-size="12" class="t2" text-anchor="start" >OOM 임계 ~90 → ~180 스트림</text></svg>
+<text x="656.0" y="318.0" font-size="12" class="t2" text-anchor="start" >힙 한계 동시 ~90(OOM) → 약 246</text></svg>

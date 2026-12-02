@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-labelledby="t d"><title id="t">RAG 과부하 셰딩 검증</title><desc id="d">상한 90에서 VU 90, 135, 270으로 부하를 올려도 처리량은 4.00, 4.02, 4.04 RPS로 평평했고 동시 실행은 정확히 90에서 멈췄으며 재기동은 0회였다. 리미터가 없던 런 3은 VU140에서 완료 0건, 502 38,543건, OOM 재기동 3회였다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-labelledby="t d"><title id="t">RAG 과부하 셰딩 검증</title><desc id="d">상한 90에서 VU 90, 135, 270으로 부하를 올려도 처리량은 4.00, 4.02, 4.04 RPS로 평평했고 동시 실행은 정확히 90에서 멈췄으며 재기동은 0회였다. 리미터가 없던 2026-08-27 런은 VU140 구간에서 완료 0건, 502 38,543건이었고 붕괴 12분 동안 OOM 재기동이 3회 있었다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
 @media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
 .bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
 .panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
@@ -62,44 +62,46 @@
 .lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
 .ah-gray{fill:var(--gray)}
 .ring{stroke:var(--bg);stroke-width:2}
-.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="399.0" rx="14" class="bg" />
+.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="427.0" rx="14" class="bg" />
 <text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >과부하 셰딩 — 3배 부하에도 처리량이 무너지지 않는다</text>
-<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >RAG 리미터 90 · Bedrock 풀 120 · 2026-09-05 런 6 (429 받으면 5초 후 재시도)</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >RAG 리미터 90 · Bedrock 풀 120 · 2026-09-05 · k6는 429를 받으면 5초 후 재시도 · p99 배수는 VU90 대비</text>
 <text x="120.0" y="92.0" font-size="11.5" class="t2 sb" text-anchor="start" >동시 요청 (VU)</text>
 <text x="600.0" y="92.0" font-size="11.5" class="t2 sb" text-anchor="start" >처리량</text>
 <text x="690.0" y="92.0" font-size="11.5" class="t2 sb" text-anchor="start" >p99 배수</text>
 <text x="790.0" y="92.0" font-size="11.5" class="t2 sb" text-anchor="start" >429 거절</text>
 <text x="28.0" y="130.0" font-size="13" class="t b" text-anchor="start" >VU 90</text>
-<text x="28.0" y="146.0" font-size="10.5" class="t2" text-anchor="start" >1× 부하</text>
+<text x="28.0" y="146.0" font-size="11.5" class="t2" text-anchor="start" >1× 부하</text>
 <rect x="120.0" y="116.0" width="142.3" height="24.0" rx="4" class="f-violet" />
 <text x="130.0" y="133.0" font-size="11.5" class="wt b" text-anchor="start" >처리 90</text>
 <text x="600.0" y="133.0" font-size="13" class="t b" text-anchor="start" >4.00 RPS</text>
 <text x="690.0" y="133.0" font-size="13" class="t b" text-anchor="start" >×1.00</text>
 <text x="790.0" y="133.0" font-size="12.5" class="t" text-anchor="start" >2건</text>
 <text x="28.0" y="180.0" font-size="13" class="t b" text-anchor="start" >VU 135</text>
-<text x="28.0" y="196.0" font-size="10.5" class="t2" text-anchor="start" >1.5× 부하</text>
+<text x="28.0" y="196.0" font-size="11.5" class="t2" text-anchor="start" >1.5× 부하</text>
 <rect x="120.0" y="166.0" width="142.3" height="24.0" rx="4" class="f-violet" />
 <text x="130.0" y="183.0" font-size="11.5" class="wt b" text-anchor="start" >처리 90</text>
 <rect x="264.3" y="166.0" width="70.7" height="24.0" rx="4" class="tint-red" />
-<text x="343.0" y="183.0" font-size="11.5" class="t sb" text-anchor="start" >즉시 429  +45</text>
+<text x="273.3" y="183.0" font-size="11.5" class="t sb" text-anchor="start" >429  +45</text>
 <text x="600.0" y="183.0" font-size="13" class="t b" text-anchor="start" >4.02 RPS</text>
 <text x="690.0" y="183.0" font-size="13" class="t b" text-anchor="start" >×0.77</text>
 <text x="790.0" y="183.0" font-size="12.5" class="t" text-anchor="start" >3,522건</text>
 <text x="28.0" y="230.0" font-size="13" class="t b" text-anchor="start" >VU 270</text>
-<text x="28.0" y="246.0" font-size="10.5" class="t2" text-anchor="start" >3× 부하</text>
+<text x="28.0" y="246.0" font-size="11.5" class="t2" text-anchor="start" >3× 부하</text>
 <rect x="120.0" y="216.0" width="142.3" height="24.0" rx="4" class="f-violet" />
 <text x="130.0" y="233.0" font-size="11.5" class="wt b" text-anchor="start" >처리 90</text>
 <rect x="264.3" y="216.0" width="285.7" height="24.0" rx="4" class="tint-red" />
-<text x="273.3" y="233.0" font-size="11.5" class="t sb" text-anchor="start" >즉시 429  +180</text>
+<text x="273.3" y="233.0" font-size="11.5" class="t sb" text-anchor="start" >429  +180</text>
 <text x="600.0" y="233.0" font-size="13" class="t b" text-anchor="start" >4.04 RPS</text>
 <text x="690.0" y="233.0" font-size="13" class="t b" text-anchor="start" >×0.80</text>
 <text x="790.0" y="233.0" font-size="12.5" class="t" text-anchor="start" >14,192건</text>
-<text x="28.0" y="274.0" font-size="11.5" class="t2" text-anchor="start" >동시 실행 최대값은 세 레벨 모두 정확히 90, LLM 스트림 최대 90 / 89 / 89 — 상한을 한 번도 넘지 않았다. 통과한 요청의 꼬리 지연은 오히려 좋아졌다.</text>
-<rect x="28.0" y="296.0" width="440.0" height="82.0" rx="10" class="tint-red" />
-<text x="248.0" y="324.0" font-size="13.5" class="t b" text-anchor="middle" >리미터 없음 · 런 3 (VU140)</text>
-<text x="248.0" y="341.3" font-size="11.5" class="t2" text-anchor="middle" >12분 동안 완료 0건 · 502 38,543건</text>
-<text x="248.0" y="357.9" font-size="11.5" class="t2" text-anchor="middle" >OOM 재기동 3회 — 대기열이 힙과 풀을 다 먹었다</text>
-<rect x="492.0" y="296.0" width="440.0" height="82.0" rx="10" class="tint-violet" />
-<text x="712.0" y="324.0" font-size="13.5" class="t b" text-anchor="middle" >리미터 90 · 런 6 (VU270)</text>
-<text x="712.0" y="341.3" font-size="11.5" class="t2" text-anchor="middle" >완료 1,725건 · 처리량 4.04 RPS</text>
-<text x="712.0" y="357.9" font-size="11.5" class="t2" text-anchor="middle" >재기동 0회 · 3,089초 연속 가동</text></svg>
+<text x="28.0" y="270.0" font-size="12" class="t2" text-anchor="start" >동시 실행 최대는 세 레벨 모두 정확히 90 (LLM 스트림 최대 90 / 89 / 89). 처리량 4.0 RPS ≈ 동시 90 ÷ 스트림 약 22초 — 그래서 평평하다.</text>
+<text x="28.0" y="288.0" font-size="12" class="t2" text-anchor="start" >통과한 요청의 꼬리 지연은 오히려 좋아졌다 — 대기가 될 요청이 429로 빠지기 때문이다.</text>
+<rect x="28.0" y="306.0" width="440.0" height="82.0" rx="10" class="tint-red" />
+<text x="248.0" y="333.3" font-size="13.5" class="t b" text-anchor="middle" >리미터 없음 · 2026-08-27 사다리</text>
+<text x="248.0" y="350.5" font-size="12" class="t2" text-anchor="middle" >VU140 구간 완료 0건 · 502 38,543건</text>
+<text x="248.0" y="367.9" font-size="12" class="t2" text-anchor="middle" >붕괴 12분(VU90~190) 동안 OOM 재기동 3회</text>
+<rect x="492.0" y="306.0" width="440.0" height="82.0" rx="10" class="tint-violet" />
+<text x="712.0" y="333.3" font-size="13.5" class="t b" text-anchor="middle" >리미터 90 · 2026-09-05 (VU270)</text>
+<text x="712.0" y="350.5" font-size="12" class="t2" text-anchor="middle" >완료 1,725건 · 처리량 4.04 RPS</text>
+<text x="712.0" y="367.9" font-size="12" class="t2" text-anchor="middle" >재기동 0회 · 약 51분 연속 가동</text>
+<text x="28.0" y="412.0" font-size="11.5" class="t2" text-anchor="start" >두 런 사이엔 리미터 외에 디코더 버퍼·Bedrock 풀·가상 스레드도 바뀌었고, 502는 즉시 재시도·429는 5초 백오프라 건수를 직접 비교하지 않는다.</text></svg>

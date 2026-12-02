@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d"><title id="t">RAG 동시성 상한 90을 정한 근거</title><desc id="d">VU만 바꾼 사다리에서 첫 토큰 p99는 VU45 대비 VU90 1.09배, VU105 1.27배, VU120 1.29배. p95는 1.00, 1.02, 1.02, 1.07로 평평해 VU120까지 통과로 읽힌다. 서버 구간 TTFB p99는 1.00, 1.02, 1.03, 1.19.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d"><title id="t">RAG 동시성 상한 90을 정한 근거</title><desc id="d">VU만 바꾼 사다리에서 첫 토큰 p99는 기준선 VU45 대비 VU90 1.09배, VU105 1.27배, VU120 1.29배. p95는 1.00, 1.02, 1.02, 1.07로 평평해 VU120까지 통과로 읽힌다. 서버 구간 TTFB p99는 1.00, 1.02, 1.03, 1.19.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
 @media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
 .bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
 .panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
@@ -64,22 +64,22 @@
 .ring{stroke:var(--bg);stroke-width:2}
 .wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="439.0" rx="14" class="bg" />
 <text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >RAG 동시성 상한 90 — 중앙값이 아니라 꼬리로 정했다</text>
-<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >VU만 바꾼 사다리 (리미터 200 · Bedrock 풀 250 고정, mock LLM) · 값은 무부하 VU45 대비 배수</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >VU만 바꾼 사다리 (리미터 200·Bedrock 풀 250으로 열어 둠, mock LLM) · 기준선 VU45(이전 상한) 대비 배수</text>
 <line x1="70.0" y1="330.0" x2="520.0" y2="330.0" class="grid"/>
-<text x="62.0" y="334.0" font-size="10.5" class="t2" text-anchor="end" >×0.9</text>
+<text x="62.0" y="334.0" font-size="11.5" class="t2" text-anchor="end" >×0.9</text>
 <line x1="70.0" y1="280.7" x2="520.0" y2="280.7" class="grid"/>
-<text x="62.0" y="284.7" font-size="10.5" class="t2" text-anchor="end" >×1.0</text>
+<text x="62.0" y="284.7" font-size="11.5" class="t2" text-anchor="end" >×1.0</text>
 <line x1="70.0" y1="231.3" x2="520.0" y2="231.3" class="grid"/>
-<text x="62.0" y="235.3" font-size="10.5" class="t2" text-anchor="end" >×1.1</text>
+<text x="62.0" y="235.3" font-size="11.5" class="t2" text-anchor="end" >×1.1</text>
 <line x1="70.0" y1="182.0" x2="520.0" y2="182.0" class="grid"/>
-<text x="62.0" y="186.0" font-size="10.5" class="t2" text-anchor="end" >×1.2</text>
+<text x="62.0" y="186.0" font-size="11.5" class="t2" text-anchor="end" >×1.2</text>
 <line x1="70.0" y1="132.7" x2="520.0" y2="132.7" class="grid"/>
-<text x="62.0" y="136.7" font-size="10.5" class="t2" text-anchor="end" >×1.3</text>
+<text x="62.0" y="136.7" font-size="11.5" class="t2" text-anchor="end" >×1.3</text>
 <line x1="70.0" y1="330.0" x2="520.0" y2="330.0" class="axis"/>
 <rect x="70" y="108" width="270.0" height="222" class="wash-blue"/>
-<text x="78.0" y="124.0" font-size="11" class="t2 sb" text-anchor="start" >통과 구간</text>
+<text x="78.0" y="124.0" font-size="11.5" class="t2 sb" text-anchor="start" >통과 구간</text>
 <line x1="70.0" y1="182.0" x2="524.0" y2="182.0" class="lnd-red"/>
-<text x="78.0" y="176.0" font-size="11" class="t sb" text-anchor="start" >기준선 ×1.2</text>
+<text x="78.0" y="176.0" font-size="11.5" class="t sb" text-anchor="start" >허용선 ×1.2</text>
 <polyline points="70.0,280.7 340.0,270.8 430.0,270.8 520.0,246.1" class="ln-gray"/>
 <circle cx="70.0" cy="280.7" r="4.5" class="f-gray ring"/>
 <circle cx="340.0" cy="270.8" r="4.5" class="f-gray ring"/>
@@ -97,35 +97,35 @@
 <circle cx="520.0" cy="137.6" r="4.5" class="f-blue ring"/>
 <circle cx="340.0" cy="275.7" r="4" style="fill:var(--bg);stroke:var(--blue);stroke-width:1.5"/>
 <circle cx="340.0" cy="295.5" r="4" style="fill:var(--bg);stroke:var(--blue);stroke-width:1.5"/>
-<text x="332.0" y="312.9" font-size="10.5" class="t2" text-anchor="end" >재현 3회: 1.01 · 0.97 · 1.09</text>
-<text x="530.0" y="141.6" font-size="11" class="t sb" text-anchor="start" >p99 ×1.29</text>
-<text x="530.0" y="190.9" font-size="11" class="t2" text-anchor="start" >TTFB ×1.19</text>
-<text x="530.0" y="250.1" font-size="11" class="t2" text-anchor="start" >p95 ×1.07</text>
+<text x="332.0" y="312.9" font-size="11.5" class="t2" text-anchor="end" >재현 3회: 1.01 · 0.97 · 1.09</text>
+<text x="530.0" y="141.6" font-size="11.5" class="t sb" text-anchor="start" >p99 ×1.29</text>
+<text x="530.0" y="190.9" font-size="11.5" class="t2" text-anchor="start" >서버 ×1.19</text>
+<text x="530.0" y="250.1" font-size="11.5" class="t2" text-anchor="start" >p95 ×1.07</text>
 <text x="70.0" y="348.0" font-size="11.5" class="t sb" text-anchor="middle" >VU 45</text>
-<text x="70.0" y="364.0" font-size="10.5" class="t2" text-anchor="middle" >2.00 RPS</text>
+<text x="70.0" y="364.0" font-size="11.5" class="t2" text-anchor="middle" >2.00 RPS</text>
 <text x="340.0" y="348.0" font-size="11.5" class="t b" text-anchor="middle" >VU 90</text>
-<text x="340.0" y="364.0" font-size="10.5" class="t2" text-anchor="middle" >4.03 RPS</text>
+<text x="340.0" y="364.0" font-size="11.5" class="t2" text-anchor="middle" >4.03 RPS</text>
 <text x="430.0" y="348.0" font-size="11.5" class="t sb" text-anchor="middle" >VU 105</text>
-<text x="430.0" y="364.0" font-size="10.5" class="t2" text-anchor="middle" >4.72 RPS</text>
+<text x="430.0" y="364.0" font-size="11.5" class="t2" text-anchor="middle" >4.72 RPS</text>
 <text x="520.0" y="348.0" font-size="11.5" class="t sb" text-anchor="middle" >VU 120</text>
-<text x="520.0" y="364.0" font-size="10.5" class="t2" text-anchor="middle" >5.34 RPS</text>
+<text x="520.0" y="364.0" font-size="11.5" class="t2" text-anchor="middle" >5.34 RPS</text>
 <text x="340.0" y="100.0" font-size="11.5" class="t b" text-anchor="middle" >상한 90</text>
 <rect x="70.0" y="383.0" width="12.0" height="10.0" rx="2" class="f-blue" />
 <text x="87.0" y="392.0" font-size="11.5" class="t2" text-anchor="start" >첫 토큰 p99</text>
 <rect x="164.1" y="383.0" width="12.0" height="10.0" rx="2" class="f-aqua" />
-<text x="181.1" y="392.0" font-size="11.5" class="t2" text-anchor="start" >서버 구간 TTFB p99</text>
-<rect x="300.8" y="383.0" width="12.0" height="10.0" rx="2" class="f-gray" />
-<text x="317.8" y="392.0" font-size="11.5" class="t2" text-anchor="start" >첫 토큰 p95</text>
+<text x="181.1" y="392.0" font-size="11.5" class="t2" text-anchor="start" >서버 구간 p99 (첫 SSE 이벤트)</text>
+<rect x="349.8" y="383.0" width="12.0" height="10.0" rx="2" class="f-gray" />
+<text x="366.8" y="392.0" font-size="11.5" class="t2" text-anchor="start" >첫 토큰 p95</text>
 <text x="604.0" y="104.0" font-size="12.5" class="t b" text-anchor="start" >p95만 봤다면 120까지 통과</text>
-<text x="604.0" y="123.0" font-size="11.5" class="t2" text-anchor="start" >p95 배수 1.00 → 1.07로 평평하다.</text>
-<text x="604.0" y="140.0" font-size="11.5" class="t2" text-anchor="start" >동시성의 대가는 꼬리에 드러난다.</text>
-<text x="604.0" y="178.0" font-size="12.5" class="t b" text-anchor="start" >손잡이는 VU 하나만 움직였다</text>
-<text x="604.0" y="197.0" font-size="11.5" class="t2" text-anchor="start" >풀·힙·DB CPU·HikariCP 모두 여유 —</text>
-<text x="604.0" y="214.0" font-size="11.5" class="t2" text-anchor="start" >남은 변수는 꼬리 지연뿐이었다.</text>
-<text x="604.0" y="252.0" font-size="12.5" class="t b" text-anchor="start" >두 지표 모두 통과하는 유일한 레벨</text>
-<text x="604.0" y="271.0" font-size="11.5" class="t2" text-anchor="start" >서버 구간(TTFB)은 120까지 버티지만</text>
-<text x="604.0" y="288.0" font-size="11.5" class="t2" text-anchor="start" >TTFT까지 여유 있게 통과하는 건 90.</text>
-<text x="604.0" y="326.0" font-size="12.5" class="t b" text-anchor="start" >이전 값 45는 순환 논증이었다</text>
-<text x="604.0" y="345.0" font-size="11.5" class="t2" text-anchor="start" >SDK 기본 풀 50이 만든 대기를 &#x27;무릎&#x27;으로</text>
-<text x="604.0" y="362.0" font-size="11.5" class="t2" text-anchor="start" >읽었다 — 예상 대기 8.6s ≈ 실측 8.1s.</text>
+<text x="604.0" y="123.0" font-size="12" class="t2" text-anchor="start" >p95 배수 1.00 → 1.07로 평평하다.</text>
+<text x="604.0" y="140.0" font-size="12" class="t2" text-anchor="start" >동시성의 대가는 꼬리에 드러난다.</text>
+<text x="604.0" y="178.0" font-size="12.5" class="t b" text-anchor="start" >서버 구간은 120까지 버텼다</text>
+<text x="604.0" y="197.0" font-size="12" class="t2" text-anchor="start" >첫 SSE 이벤트까지(유입 제어·전처리·검색)는</text>
+<text x="604.0" y="214.0" font-size="12" class="t2" text-anchor="start" >p99 ×1.19 — 120% 안이다.</text>
+<text x="604.0" y="252.0" font-size="12.5" class="t b" text-anchor="start" >두 지표 모두 여유 있게 통과한 최고 레벨</text>
+<text x="604.0" y="271.0" font-size="12" class="t2" text-anchor="start" >측정한 45 · 90 · 105 · 120 중 90.</text>
+<text x="604.0" y="288.0" font-size="12" class="t2" text-anchor="start" >풀·힙·DB CPU는 모두 여유였다.</text>
+<text x="604.0" y="326.0" font-size="12.5" class="t b" text-anchor="start" >이전 값 45는 SDK 풀의 그림자</text>
+<text x="604.0" y="345.0" font-size="12" class="t2" text-anchor="start" >AWS SDK 기본 풀 50이 만든 대기를</text>
+<text x="604.0" y="362.0" font-size="12" class="t2" text-anchor="start" >잰 값이었다 — VU70 예상 8.6s ≈ 실측 8.1s.</text>
 <text x="604.0" y="416.0" font-size="11.5" class="t sb" text-anchor="start" >상한 45 → 90 · 처리량 2.00 → 4.03 RPS</text></svg>
