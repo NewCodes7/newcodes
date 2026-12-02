@@ -5,3 +5,4 @@
 - `crawling/`: 크롤링 정책 및 준수 문서
 - `search/`: 검색·RAG 관련 설계 문서
 - `learning/`: 성능 최적화 경험을 정리한 학습 자료
+- `images/readme/`: 루트 README 인포그래픽 (SVG, 라이트/다크 자동 전환)

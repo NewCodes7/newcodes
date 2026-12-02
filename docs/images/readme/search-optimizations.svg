@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-labelledby="t d"><title id="t">검색 성능 개선 A/B 결과</title><desc id="d">k6 부하테스트로 하나씩 A/B 측정한 검색 최적화. 요청당 버퍼 블록 92% 감소, 커넥션 점유 55% 감소, article 인덱스 스캔 96% 감소 등.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
+.bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.panel0{fill:var(--panel)}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)}
+.b{font-weight:700} .sb{font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.ln{stroke:var(--ink2);stroke-width:1.5;fill:none}
+.lnd{stroke:var(--ink2);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.ah{fill:var(--ink2)}
+.nofill{fill:none}
+.f-blue{fill:var(--blue)}
+.s-blue{stroke:var(--blue)}
+.tint-blue{fill:var(--blue);fill-opacity:.10;stroke:var(--blue);stroke-width:1.5}
+.wash-blue{fill:var(--blue);fill-opacity:.07}
+.ln-blue{stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-blue{stroke:var(--blue);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-blue{fill:var(--blue)}
+.f-orange{fill:var(--orange)}
+.s-orange{stroke:var(--orange)}
+.tint-orange{fill:var(--orange);fill-opacity:.10;stroke:var(--orange);stroke-width:1.5}
+.wash-orange{fill:var(--orange);fill-opacity:.07}
+.ln-orange{stroke:var(--orange);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-orange{stroke:var(--orange);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-orange{fill:var(--orange)}
+.f-aqua{fill:var(--aqua)}
+.s-aqua{stroke:var(--aqua)}
+.tint-aqua{fill:var(--aqua);fill-opacity:.10;stroke:var(--aqua);stroke-width:1.5}
+.wash-aqua{fill:var(--aqua);fill-opacity:.07}
+.ln-aqua{stroke:var(--aqua);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-aqua{stroke:var(--aqua);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-aqua{fill:var(--aqua)}
+.f-violet{fill:var(--violet)}
+.s-violet{stroke:var(--violet)}
+.tint-violet{fill:var(--violet);fill-opacity:.10;stroke:var(--violet);stroke-width:1.5}
+.wash-violet{fill:var(--violet);fill-opacity:.07}
+.ln-violet{stroke:var(--violet);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-violet{stroke:var(--violet);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-violet{fill:var(--violet)}
+.f-red{fill:var(--red)}
+.s-red{stroke:var(--red)}
+.tint-red{fill:var(--red);fill-opacity:.10;stroke:var(--red);stroke-width:1.5}
+.wash-red{fill:var(--red);fill-opacity:.07}
+.ln-red{stroke:var(--red);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-red{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-red{fill:var(--red)}
+.f-green{fill:var(--green)}
+.s-green{stroke:var(--green)}
+.tint-green{fill:var(--green);fill-opacity:.10;stroke:var(--green);stroke-width:1.5}
+.wash-green{fill:var(--green);fill-opacity:.07}
+.ln-green{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-green{stroke:var(--green);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-green{fill:var(--green)}
+.f-gray{fill:var(--gray)}
+.s-gray{stroke:var(--gray)}
+.tint-gray{fill:var(--gray);fill-opacity:.10;stroke:var(--gray);stroke-width:1.5}
+.wash-gray{fill:var(--gray);fill-opacity:.07}
+.ln-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-gray{fill:var(--gray)}
+.ring{stroke:var(--bg);stroke-width:2}
+.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="535.0" rx="14" class="bg" />
+<text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >검색 성능 개선 — 한 번에 하나씩 A/B로 쟀다</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >k6 (AWS Fargate) 캐시 미스 모드 · 막대 = 개선 전을 100%로 둔 개선 후 비율</text>
+<rect x="640.0" y="74.0" width="26.0" height="10.0" rx="2" class="panel0" style="fill:var(--grid)"/>
+<text x="672.0" y="83.0" font-size="11.5" class="t2" text-anchor="start" >개선 전</text>
+<rect x="736.0" y="74.0" width="26.0" height="10.0" rx="2" class="f-blue" />
+<text x="768.0" y="83.0" font-size="11.5" class="t2" text-anchor="start" >개선 후</text>
+<text x="28.0" y="112.0" font-size="13" class="t b" text-anchor="start" >임베딩 API 호출에서 @Transactional 제거</text>
+<text x="932.0" y="112.0" font-size="11.5" class="t2 sb" text-anchor="end" >VU100 RPS 16.3 → 84.2 · 캐시 히트 모드</text>
+<text x="44.0" y="139.0" font-size="12" class="t2" text-anchor="start" >VU100 에러율</text>
+<path d="M236.0,129.0 H612.0 Q616.0,129.0 616.0,133.0 V137.0 Q616.0,141.0 612.0,141.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="129" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,129.0 H253.6 Q257.6,129.0 257.6,133.0 V137.0 Q257.6,141.0 253.6,141.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="139.0" font-size="12" class="t" text-anchor="start" >31.6% → 1.8%</text>
+<text x="932.0" y="139.0" font-size="13" class="t b" text-anchor="end" >−94%</text>
+<text x="28.0" y="174.0" font-size="13" class="t b" text-anchor="start" >쿼리 벡터 파라미터 행별 재파싱 제거 (MATERIALIZED CTE)</text>
+<text x="932.0" y="174.0" font-size="11.5" class="t2 sb" text-anchor="end" >VU5 RPS 2.09 → 2.29</text>
+<text x="44.0" y="201.0" font-size="12" class="t2" text-anchor="start" >벡터 보충 쿼리 (SQL 단독)</text>
+<path d="M236.0,191.0 H612.0 Q616.0,191.0 616.0,195.0 V199.0 Q616.0,203.0 612.0,203.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="191" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,191.0 H253.9 Q257.9,191.0 257.9,195.0 V199.0 Q257.9,203.0 253.9,203.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="201.0" font-size="12" class="t" text-anchor="start" >91.2 → 5.3ms</text>
+<text x="932.0" y="201.0" font-size="13" class="t b" text-anchor="end" >17×</text>
+<text x="28.0" y="236.0" font-size="13" class="t b" text-anchor="start" >워밍 쿼리 제거 · 유의어 확장 병렬화 · UNION ALL 재작성</text>
+<text x="932.0" y="236.0" font-size="11.5" class="t2 sb" text-anchor="end" >VU5 RPS 2.29 → 5.93</text>
+<text x="44.0" y="263.0" font-size="12" class="t2" text-anchor="start" >요청당 버퍼 블록</text>
+<path d="M236.0,253.0 H612.0 Q616.0,253.0 616.0,257.0 V261.0 Q616.0,265.0 612.0,265.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="253" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,253.0 H261.6 Q265.6,253.0 265.6,257.0 V261.0 Q265.6,265.0 261.6,265.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="263.0" font-size="12" class="t" text-anchor="start" >226,152 → 17,621</text>
+<text x="932.0" y="263.0" font-size="13" class="t b" text-anchor="end" >−92%</text>
+<text x="44.0" y="291.0" font-size="12" class="t2" text-anchor="start" >요청당 DB CPU</text>
+<path d="M236.0,281.0 H612.0 Q616.0,281.0 616.0,285.0 V289.0 Q616.0,293.0 612.0,293.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="281" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,281.0 H324.5 Q328.5,281.0 328.5,285.0 V289.0 Q328.5,293.0 324.5,293.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="291.0" font-size="12" class="t" text-anchor="start" >0.731 → 0.178 s</text>
+<text x="932.0" y="291.0" font-size="13" class="t b" text-anchor="end" >−76%</text>
+<text x="28.0" y="326.0" font-size="13" class="t b" text-anchor="start" >/api/** OSIV off</text>
+<text x="932.0" y="326.0" font-size="11.5" class="t2 sb" text-anchor="end" >VU5 RPS 5.30 → 11.35</text>
+<text x="44.0" y="353.0" font-size="12" class="t2" text-anchor="start" >요청당 커넥션 점유</text>
+<path d="M236.0,343.0 H612.0 Q616.0,343.0 616.0,347.0 V351.0 Q616.0,355.0 612.0,355.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="343" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,343.0 H404.3 Q408.3,343.0 408.3,347.0 V351.0 Q408.3,355.0 404.3,355.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="353.0" font-size="12" class="t" text-anchor="start" >430 → 195ms</text>
+<text x="932.0" y="353.0" font-size="13" class="t b" text-anchor="end" >−55%</text>
+<text x="44.0" y="381.0" font-size="12" class="t2" text-anchor="start" >VU5 p95</text>
+<path d="M236.0,371.0 H612.0 Q616.0,371.0 616.0,375.0 V379.0 Q616.0,383.0 612.0,383.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="371" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,371.0 H296.1 Q300.1,371.0 300.1,375.0 V379.0 Q300.1,383.0 296.1,383.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="381.0" font-size="12" class="t" text-anchor="start" >3,312 → 559ms</text>
+<text x="932.0" y="381.0" font-size="13" class="t b" text-anchor="end" >−83%</text>
+<text x="28.0" y="416.0" font-size="13" class="t b" text-anchor="start" >중복 article 조인 제거</text>
+<text x="932.0" y="416.0" font-size="11.5" class="t2 sb" text-anchor="end" >VU10 RPS 8.08 → 13.86</text>
+<text x="44.0" y="443.0" font-size="12" class="t2" text-anchor="start" >요청당 article 인덱스 스캔</text>
+<path d="M236.0,433.0 H612.0 Q616.0,433.0 616.0,437.0 V441.0 Q616.0,445.0 612.0,445.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="433" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,433.0 H248.8 Q252.8,433.0 252.8,437.0 V441.0 Q252.8,445.0 248.8,445.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="443.0" font-size="12" class="t" text-anchor="start" >1,113 → 49회</text>
+<text x="932.0" y="443.0" font-size="13" class="t b" text-anchor="end" >−96%</text>
+<text x="44.0" y="471.0" font-size="12" class="t2" text-anchor="start" >VU10 p95</text>
+<path d="M236.0,461.0 H612.0 Q616.0,461.0 616.0,465.0 V469.0 Q616.0,473.0 612.0,473.0 H236.0 Z" class="panel0"/>
+<rect x="236" y="461" width="380" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M236.0,461.0 H403.2 Q407.2,461.0 407.2,465.0 V469.0 Q407.2,473.0 403.2,473.0 H236.0 Z" class="f-blue"/>
+<text x="630.0" y="471.0" font-size="12" class="t" text-anchor="start" >2,042 → 920ms</text>
+<text x="932.0" y="471.0" font-size="13" class="t b" text-anchor="end" >−55%</text>
+<text x="28.0" y="514.0" font-size="11" class="t2" text-anchor="start" >RPS는 각 A/B의 같은 부하 레벨 값 (서로 다른 날의 런이라 단순 누적 비교는 하지 않는다)</text></svg>

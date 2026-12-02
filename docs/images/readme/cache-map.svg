@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-labelledby="t d"><title id="t">캐시가 건너뛰게 하는 단계</title><desc id="d">RAG는 답변 1시간, 전처리 6시간, 근거 글 10분, 청크 5분, 쿼리 임베딩은 DB에 영구 캐시한다. 검색은 같은 키워드 동시 요청을 single-flight로 묶고 결과를 5분 캐시하며, 유의어 확장 30분, 벡터 결과 5분, 쿼리 임베딩을 DB에 캐시한다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
+.bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.panel0{fill:var(--panel)}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)}
+.b{font-weight:700} .sb{font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.ln{stroke:var(--ink2);stroke-width:1.5;fill:none}
+.lnd{stroke:var(--ink2);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.ah{fill:var(--ink2)}
+.nofill{fill:none}
+.f-blue{fill:var(--blue)}
+.s-blue{stroke:var(--blue)}
+.tint-blue{fill:var(--blue);fill-opacity:.10;stroke:var(--blue);stroke-width:1.5}
+.wash-blue{fill:var(--blue);fill-opacity:.07}
+.ln-blue{stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-blue{stroke:var(--blue);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-blue{fill:var(--blue)}
+.f-orange{fill:var(--orange)}
+.s-orange{stroke:var(--orange)}
+.tint-orange{fill:var(--orange);fill-opacity:.10;stroke:var(--orange);stroke-width:1.5}
+.wash-orange{fill:var(--orange);fill-opacity:.07}
+.ln-orange{stroke:var(--orange);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-orange{stroke:var(--orange);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-orange{fill:var(--orange)}
+.f-aqua{fill:var(--aqua)}
+.s-aqua{stroke:var(--aqua)}
+.tint-aqua{fill:var(--aqua);fill-opacity:.10;stroke:var(--aqua);stroke-width:1.5}
+.wash-aqua{fill:var(--aqua);fill-opacity:.07}
+.ln-aqua{stroke:var(--aqua);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-aqua{stroke:var(--aqua);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-aqua{fill:var(--aqua)}
+.f-violet{fill:var(--violet)}
+.s-violet{stroke:var(--violet)}
+.tint-violet{fill:var(--violet);fill-opacity:.10;stroke:var(--violet);stroke-width:1.5}
+.wash-violet{fill:var(--violet);fill-opacity:.07}
+.ln-violet{stroke:var(--violet);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-violet{stroke:var(--violet);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-violet{fill:var(--violet)}
+.f-red{fill:var(--red)}
+.s-red{stroke:var(--red)}
+.tint-red{fill:var(--red);fill-opacity:.10;stroke:var(--red);stroke-width:1.5}
+.wash-red{fill:var(--red);fill-opacity:.07}
+.ln-red{stroke:var(--red);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-red{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-red{fill:var(--red)}
+.f-green{fill:var(--green)}
+.s-green{stroke:var(--green)}
+.tint-green{fill:var(--green);fill-opacity:.10;stroke:var(--green);stroke-width:1.5}
+.wash-green{fill:var(--green);fill-opacity:.07}
+.ln-green{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-green{stroke:var(--green);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-green{fill:var(--green)}
+.f-gray{fill:var(--gray)}
+.s-gray{stroke:var(--gray)}
+.tint-gray{fill:var(--gray);fill-opacity:.10;stroke:var(--gray);stroke-width:1.5}
+.wash-gray{fill:var(--gray);fill-opacity:.07}
+.ln-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-gray{fill:var(--gray)}
+.ring{stroke:var(--bg);stroke-width:2}
+.wt{fill:#ffffff}</style><defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs><rect x="0.5" y="0.5" width="959.0" height="419.0" rx="14" class="bg" />
+<text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >캐시 지도 — 각 캐시가 어떤 단계를 건너뛰게 하나</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >Caffeine 로컬 캐시 15종 + 쿼리 임베딩 DB 캐시 · 새 글 크롤링·유의어 변경 시 무효화</text>
+<text x="28.0" y="106.0" font-size="13.5" class="t b" text-anchor="start" >RAG</text>
+<rect x="96.0" y="80.0" width="124.0" height="42.0" rx="10" class="bg" />
+<text x="158.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >질문</text>
+<rect x="234.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
+<text x="296.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >전처리 LLM</text>
+<line x1="221.0" y1="101.0" x2="231.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="372.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
+<text x="434.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >쿼리 임베딩</text>
+<line x1="359.0" y1="101.0" x2="369.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="510.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
+<text x="572.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >하이브리드 검색</text>
+<line x1="497.0" y1="101.0" x2="507.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="648.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
+<text x="710.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >청크 조회</text>
+<line x1="635.0" y1="101.0" x2="645.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="786.0" y="80.0" width="124.0" height="42.0" rx="10" class="tint-violet" />
+<text x="848.0" y="104.4" font-size="12.5" class="t b" text-anchor="middle" >답변 LLM</text>
+<line x1="773.0" y1="101.0" x2="783.0" y2="101.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="240.0" y="132.0" width="664.0" height="24.0" rx="12" class="tint-gray" />
+<text x="252.0" y="148.0" font-size="11.5" class="t sb" text-anchor="start" >ragAnswer — hit면 저장된 답변을 SSE로 재생</text>
+<text x="892.0" y="148.0" font-size="11" class="t2" text-anchor="end" >1시간 · 첫 턴만</text>
+<rect x="234.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="296.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >ragPreprocess</text>
+<text x="296.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >6시간</text>
+<rect x="372.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="434.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >쿼리 임베딩</text>
+<text x="434.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >DB 테이블 · 영구</text>
+<rect x="510.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="572.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >ragTopArticles</text>
+<text x="572.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >10분</text>
+<rect x="648.0" y="164.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="710.0" y="180.0" font-size="10.5" class="t sb" text-anchor="middle" >chunkSearchResults</text>
+<text x="710.0" y="195.0" font-size="10.5" class="t2" text-anchor="middle" >5분</text>
+<text x="28.0" y="276.0" font-size="13.5" class="t b" text-anchor="start" >검색</text>
+<rect x="96.0" y="250.0" width="124.0" height="42.0" rx="10" class="bg" />
+<text x="158.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >검색어</text>
+<rect x="234.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
+<text x="296.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >유의어 확장</text>
+<line x1="221.0" y1="271.0" x2="231.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="372.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
+<text x="434.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >쿼리 임베딩</text>
+<line x1="359.0" y1="271.0" x2="369.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="510.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
+<text x="572.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >BM25 ∥ Vector</text>
+<line x1="497.0" y1="271.0" x2="507.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="648.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
+<text x="710.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >NSF 융합</text>
+<line x1="635.0" y1="271.0" x2="645.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="786.0" y="250.0" width="124.0" height="42.0" rx="10" class="tint-blue" />
+<text x="848.0" y="274.4" font-size="12.5" class="t b" text-anchor="middle" >페이지 조립</text>
+<line x1="773.0" y1="271.0" x2="783.0" y2="271.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="240.0" y="302.0" width="526.0" height="24.0" rx="12" class="tint-gray" />
+<text x="252.0" y="318.0" font-size="11.5" class="t sb" text-anchor="start" >hybridCore single-flight — 동시 요청은 합류, 끝나면 결과 캐시</text>
+<text x="754.0" y="318.0" font-size="11" class="t2" text-anchor="end" >5분</text>
+<rect x="234.0" y="334.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="296.0" y="350.0" font-size="10.5" class="t sb" text-anchor="middle" >searchTermExpansion</text>
+<text x="296.0" y="365.0" font-size="10.5" class="t2" text-anchor="middle" >30분</text>
+<rect x="372.0" y="334.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="434.0" y="350.0" font-size="10.5" class="t sb" text-anchor="middle" >쿼리 임베딩</text>
+<text x="434.0" y="365.0" font-size="10.5" class="t2" text-anchor="middle" >DB 테이블 · 영구</text>
+<rect x="510.0" y="334.0" width="124.0" height="38.0" rx="10" class="tint-gray" />
+<text x="572.0" y="350.0" font-size="10.5" class="t sb" text-anchor="middle" >vectorSearchResults</text>
+<text x="572.0" y="365.0" font-size="10.5" class="t2" text-anchor="middle" >5분</text></svg>

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="t d"><title id="t">벡터 검색 2단계 퍼널</title><desc id="d">15.5만 청크를 binary HNSW로 200개 후보까지 줄이고, halfvec 코사인으로 재계산해 아티클별 상위 3청크 평균이 0.52 이상인 글만 남긴다. 벡터 1개 크기는 float32 4,096바이트, halfvec 2,048바이트, bit 128바이트.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
+.bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.panel0{fill:var(--panel)}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)}
+.b{font-weight:700} .sb{font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.ln{stroke:var(--ink2);stroke-width:1.5;fill:none}
+.lnd{stroke:var(--ink2);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.ah{fill:var(--ink2)}
+.nofill{fill:none}
+.f-blue{fill:var(--blue)}
+.s-blue{stroke:var(--blue)}
+.tint-blue{fill:var(--blue);fill-opacity:.10;stroke:var(--blue);stroke-width:1.5}
+.wash-blue{fill:var(--blue);fill-opacity:.07}
+.ln-blue{stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-blue{stroke:var(--blue);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-blue{fill:var(--blue)}
+.f-orange{fill:var(--orange)}
+.s-orange{stroke:var(--orange)}
+.tint-orange{fill:var(--orange);fill-opacity:.10;stroke:var(--orange);stroke-width:1.5}
+.wash-orange{fill:var(--orange);fill-opacity:.07}
+.ln-orange{stroke:var(--orange);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-orange{stroke:var(--orange);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-orange{fill:var(--orange)}
+.f-aqua{fill:var(--aqua)}
+.s-aqua{stroke:var(--aqua)}
+.tint-aqua{fill:var(--aqua);fill-opacity:.10;stroke:var(--aqua);stroke-width:1.5}
+.wash-aqua{fill:var(--aqua);fill-opacity:.07}
+.ln-aqua{stroke:var(--aqua);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-aqua{stroke:var(--aqua);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-aqua{fill:var(--aqua)}
+.f-violet{fill:var(--violet)}
+.s-violet{stroke:var(--violet)}
+.tint-violet{fill:var(--violet);fill-opacity:.10;stroke:var(--violet);stroke-width:1.5}
+.wash-violet{fill:var(--violet);fill-opacity:.07}
+.ln-violet{stroke:var(--violet);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-violet{stroke:var(--violet);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-violet{fill:var(--violet)}
+.f-red{fill:var(--red)}
+.s-red{stroke:var(--red)}
+.tint-red{fill:var(--red);fill-opacity:.10;stroke:var(--red);stroke-width:1.5}
+.wash-red{fill:var(--red);fill-opacity:.07}
+.ln-red{stroke:var(--red);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-red{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-red{fill:var(--red)}
+.f-green{fill:var(--green)}
+.s-green{stroke:var(--green)}
+.tint-green{fill:var(--green);fill-opacity:.10;stroke:var(--green);stroke-width:1.5}
+.wash-green{fill:var(--green);fill-opacity:.07}
+.ln-green{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-green{stroke:var(--green);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-green{fill:var(--green)}
+.f-gray{fill:var(--gray)}
+.s-gray{stroke:var(--gray)}
+.tint-gray{fill:var(--gray);fill-opacity:.10;stroke:var(--gray);stroke-width:1.5}
+.wash-gray{fill:var(--gray);fill-opacity:.07}
+.ln-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-gray{fill:var(--gray)}
+.ring{stroke:var(--bg);stroke-width:2}
+.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="329.0" rx="14" class="bg" />
+<text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >벡터 검색 — 2단계 퍼널</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >싼 비교로 후보를 추리고, 정밀 계산은 후보에만 한다 (Clova Embedding v2, 1024차원)</text>
+<polygon points="28,111.0 158,130.0 158,242.0 28,261.0" class="tint-gray"/>
+<text x="93.0" y="182.0" font-size="14" class="t b" text-anchor="middle" >154,992</text>
+<text x="93.0" y="200.0" font-size="11.5" class="t2 sb" text-anchor="middle" >전체 청크</text>
+<polygon points="160,130.0 290,146.0 290,226.0 160,242.0" class="tint-aqua"/>
+<text x="225.0" y="182.0" font-size="14" class="t b" text-anchor="middle" >후보 200청크</text>
+<text x="225.0" y="200.0" font-size="11.5" class="t2 sb" text-anchor="middle" >Stage 1</text>
+<text x="225.0" y="288.0" font-size="11" class="t sb" text-anchor="middle" >binary HNSW</text>
+<text x="225.0" y="305.0" font-size="11" class="t2" text-anchor="middle" >해밍 거리 · ef_search 250</text>
+<polygon points="292,146.0 422,160.0 422,212.0 292,226.0" class="tint-aqua"/>
+<text x="357.0" y="182.0" font-size="14" class="t b" text-anchor="middle" >아티클 점수</text>
+<text x="357.0" y="200.0" font-size="11.5" class="t2 sb" text-anchor="middle" >Stage 2</text>
+<text x="357.0" y="288.0" font-size="11" class="t sb" text-anchor="middle" >halfvec 코사인 재계산</text>
+<text x="357.0" y="305.0" font-size="11" class="t2" text-anchor="middle" >아티클별 상위 3청크 평균</text>
+<polygon points="424,160.0 554,165.2 554,206.8 424,212.0" class="tint-orange"/>
+<text x="489.0" y="182.0" font-size="14" class="t b" text-anchor="middle" >≥ 0.52</text>
+<text x="489.0" y="200.0" font-size="11.5" class="t2 sb" text-anchor="middle" >임계값</text>
+<text x="489.0" y="288.0" font-size="11" class="t sb" text-anchor="middle" >일반 검색 0.52</text>
+<text x="489.0" y="305.0" font-size="11" class="t2" text-anchor="middle" >RAG 근거 검색 0.6</text>
+<text x="590.0" y="100.0" font-size="13" class="t b" text-anchor="start" >벡터 1개 저장 크기 (1024차원)</text>
+<text x="590.0" y="141.0" font-size="12" class="t" text-anchor="start" >float32 원본</text>
+<rect x="694.0" y="130.0" width="168.0" height="16.0" rx="3" class="f-gray" />
+<text x="868.0" y="143.0" font-size="11.5" class="t sb" text-anchor="start" >4,096 B</text>
+<text x="694.0" y="164.0" font-size="10.5" class="t2" text-anchor="start" >저장 안 함</text>
+<text x="590.0" y="195.0" font-size="12" class="t" text-anchor="start" >halfvec (FP16)</text>
+<rect x="694.0" y="184.0" width="84.0" height="16.0" rx="3" class="f-aqua" />
+<text x="784.0" y="197.0" font-size="11.5" class="t sb" text-anchor="start" >2,048 B</text>
+<text x="694.0" y="218.0" font-size="10.5" class="t2" text-anchor="start" >Stage 2 · 별도 테이블</text>
+<text x="590.0" y="249.0" font-size="12" class="t" text-anchor="start" >bit (binary)</text>
+<rect x="694.0" y="238.0" width="5.2" height="16.0" rx="3" class="f-aqua" />
+<text x="705.2" y="251.0" font-size="11.5" class="t sb" text-anchor="start" >128 B</text>
+<text x="694.0" y="272.0" font-size="10.5" class="t2" text-anchor="start" >Stage 1 · 청크 행에 인라인</text>
+<text x="590.0" y="300.0" font-size="11" class="t2" text-anchor="start" >bit는 float32의 1/32 — HNSW 순회 비용이 작아 후보 추리기에 쓴다</text></svg>

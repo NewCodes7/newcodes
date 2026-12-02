@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-labelledby="t d"><title id="t">검색 정확도 평가 — BM25 단독, 벡터 단독, 하이브리드</title><desc id="d">50개 쿼리, LLM 판정 950쌍. NDCG@10은 하이브리드 0.851, 벡터 단독 0.792, BM25 단독 0.705. 1단어 검색은 BM25가 가장 높고, 질문이 길수록 하이브리드와 벡터가 앞선다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
+.bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.panel0{fill:var(--panel)}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)}
+.b{font-weight:700} .sb{font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.ln{stroke:var(--ink2);stroke-width:1.5;fill:none}
+.lnd{stroke:var(--ink2);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.ah{fill:var(--ink2)}
+.nofill{fill:none}
+.f-blue{fill:var(--blue)}
+.s-blue{stroke:var(--blue)}
+.tint-blue{fill:var(--blue);fill-opacity:.10;stroke:var(--blue);stroke-width:1.5}
+.wash-blue{fill:var(--blue);fill-opacity:.07}
+.ln-blue{stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-blue{stroke:var(--blue);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-blue{fill:var(--blue)}
+.f-orange{fill:var(--orange)}
+.s-orange{stroke:var(--orange)}
+.tint-orange{fill:var(--orange);fill-opacity:.10;stroke:var(--orange);stroke-width:1.5}
+.wash-orange{fill:var(--orange);fill-opacity:.07}
+.ln-orange{stroke:var(--orange);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-orange{stroke:var(--orange);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-orange{fill:var(--orange)}
+.f-aqua{fill:var(--aqua)}
+.s-aqua{stroke:var(--aqua)}
+.tint-aqua{fill:var(--aqua);fill-opacity:.10;stroke:var(--aqua);stroke-width:1.5}
+.wash-aqua{fill:var(--aqua);fill-opacity:.07}
+.ln-aqua{stroke:var(--aqua);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-aqua{stroke:var(--aqua);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-aqua{fill:var(--aqua)}
+.f-violet{fill:var(--violet)}
+.s-violet{stroke:var(--violet)}
+.tint-violet{fill:var(--violet);fill-opacity:.10;stroke:var(--violet);stroke-width:1.5}
+.wash-violet{fill:var(--violet);fill-opacity:.07}
+.ln-violet{stroke:var(--violet);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-violet{stroke:var(--violet);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-violet{fill:var(--violet)}
+.f-red{fill:var(--red)}
+.s-red{stroke:var(--red)}
+.tint-red{fill:var(--red);fill-opacity:.10;stroke:var(--red);stroke-width:1.5}
+.wash-red{fill:var(--red);fill-opacity:.07}
+.ln-red{stroke:var(--red);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-red{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-red{fill:var(--red)}
+.f-green{fill:var(--green)}
+.s-green{stroke:var(--green)}
+.tint-green{fill:var(--green);fill-opacity:.10;stroke:var(--green);stroke-width:1.5}
+.wash-green{fill:var(--green);fill-opacity:.07}
+.ln-green{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-green{stroke:var(--green);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-green{fill:var(--green)}
+.f-gray{fill:var(--gray)}
+.s-gray{stroke:var(--gray)}
+.tint-gray{fill:var(--gray);fill-opacity:.10;stroke:var(--gray);stroke-width:1.5}
+.wash-gray{fill:var(--gray);fill-opacity:.07}
+.ln-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-gray{fill:var(--gray)}
+.ring{stroke:var(--bg);stroke-width:2}
+.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="469.0" rx="14" class="bg" />
+<text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >검색 정확도 — 무엇과 비교해 얼마나 나은가</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >2026-08-22 · 운영 API로 50개 쿼리 수집 → LLM이 950개 (쿼리, 글) 쌍을 0–3점 판정</text>
+<rect x="28.0" y="83.0" width="12.0" height="10.0" rx="2" class="f-blue" />
+<text x="45.0" y="92.0" font-size="11.5" class="t2" text-anchor="start" >BM25 단독</text>
+<rect x="119.6" y="83.0" width="12.0" height="10.0" rx="2" class="f-aqua" />
+<text x="136.6" y="92.0" font-size="11.5" class="t2" text-anchor="start" >벡터 단독</text>
+<rect x="200.4" y="83.0" width="12.0" height="10.0" rx="2" class="f-orange" />
+<text x="217.4" y="92.0" font-size="11.5" class="t2" text-anchor="start" >하이브리드</text>
+<line x1="66.0" y1="360.0" x2="452.0" y2="360.0" class="axis"/>
+<text x="58.0" y="364.0" font-size="10.5" class="t2" text-anchor="end" >0</text>
+<line x1="66.0" y1="302.0" x2="452.0" y2="302.0" class="grid"/>
+<text x="58.0" y="306.0" font-size="10.5" class="t2" text-anchor="end" >0.25</text>
+<line x1="66.0" y1="244.0" x2="452.0" y2="244.0" class="grid"/>
+<text x="58.0" y="248.0" font-size="10.5" class="t2" text-anchor="end" >0.5</text>
+<line x1="66.0" y1="186.0" x2="452.0" y2="186.0" class="grid"/>
+<text x="58.0" y="190.0" font-size="10.5" class="t2" text-anchor="end" >0.75</text>
+<line x1="66.0" y1="128.0" x2="452.0" y2="128.0" class="grid"/>
+<text x="58.0" y="132.0" font-size="10.5" class="t2" text-anchor="end" >1</text>
+<path d="M79.2,360.0 V200.5 Q79.2,196.5 83.2,196.5 H97.2 Q101.2,196.5 101.2,200.5 V360.0 Z" class="f-blue"/>
+<text x="90.2" y="190.5" font-size="10.5" class="t" text-anchor="middle" >.705</text>
+<path d="M103.2,360.0 V180.2 Q103.2,176.2 107.2,176.2 H121.2 Q125.2,176.2 125.2,180.2 V360.0 Z" class="f-aqua"/>
+<text x="114.2" y="170.2" font-size="10.5" class="t" text-anchor="middle" >.792</text>
+<path d="M127.2,360.0 V166.5 Q127.2,162.5 131.2,162.5 H145.2 Q149.2,162.5 149.2,166.5 V360.0 Z" class="f-orange"/>
+<text x="138.2" y="156.5" font-size="10.5" class="t sb" text-anchor="middle" >.851</text>
+<text x="114.2" y="380.0" font-size="12" class="t sb" text-anchor="middle" >NDCG@10</text>
+<path d="M175.8,360.0 V214.6 Q175.8,210.6 179.8,210.6 H193.8 Q197.8,210.6 197.8,214.6 V360.0 Z" class="f-blue"/>
+<path d="M199.8,360.0 V201.6 Q199.8,197.6 203.8,197.6 H217.8 Q221.8,197.6 221.8,201.6 V360.0 Z" class="f-aqua"/>
+<path d="M223.8,360.0 V187.7 Q223.8,183.7 227.8,183.7 H241.8 Q245.8,183.7 245.8,187.7 V360.0 Z" class="f-orange"/>
+<text x="234.8" y="177.7" font-size="10.5" class="t sb" text-anchor="middle" >.760</text>
+<text x="210.8" y="380.0" font-size="12" class="t sb" text-anchor="middle" >P@5</text>
+<path d="M272.2,360.0 V251.1 Q272.2,247.1 276.2,247.1 H290.2 Q294.2,247.1 294.2,251.1 V360.0 Z" class="f-blue"/>
+<path d="M296.2,360.0 V216.6 Q296.2,212.6 300.2,212.6 H314.2 Q318.2,212.6 318.2,216.6 V360.0 Z" class="f-aqua"/>
+<path d="M320.2,360.0 V208.5 Q320.2,204.5 324.2,204.5 H338.2 Q342.2,204.5 342.2,208.5 V360.0 Z" class="f-orange"/>
+<text x="331.2" y="198.5" font-size="10.5" class="t sb" text-anchor="middle" >.670</text>
+<text x="307.2" y="380.0" font-size="12" class="t sb" text-anchor="middle" >Recall@10*</text>
+<path d="M368.8,360.0 V172.4 Q368.8,168.4 372.8,168.4 H386.8 Q390.8,168.4 390.8,172.4 V360.0 Z" class="f-blue"/>
+<path d="M392.8,360.0 V172.0 Q392.8,168.0 396.8,168.0 H410.8 Q414.8,168.0 414.8,172.0 V360.0 Z" class="f-aqua"/>
+<path d="M416.8,360.0 V159.4 Q416.8,155.4 420.8,155.4 H434.8 Q438.8,155.4 438.8,159.4 V360.0 Z" class="f-orange"/>
+<text x="427.8" y="149.4" font-size="10.5" class="t sb" text-anchor="middle" >.882</text>
+<text x="403.8" y="380.0" font-size="12" class="t sb" text-anchor="middle" >MRR</text>
+<text x="28.0" y="110.0" font-size="12.5" class="t b" text-anchor="start" >전체 50개 쿼리</text>
+<text x="500.0" y="110.0" font-size="12.5" class="t b" text-anchor="start" >쿼리 유형별 NDCG@10  (각 n=10)</text>
+<line x1="626.0" y1="130.0" x2="626.0" y2="346.0" class="grid"/>
+<text x="626.0" y="380.0" font-size="10.5" class="t2" text-anchor="middle" >0.5</text>
+<line x1="676.8" y1="130.0" x2="676.8" y2="346.0" class="grid"/>
+<text x="676.8" y="380.0" font-size="10.5" class="t2" text-anchor="middle" >0.6</text>
+<line x1="727.6" y1="130.0" x2="727.6" y2="346.0" class="grid"/>
+<text x="727.6" y="380.0" font-size="10.5" class="t2" text-anchor="middle" >0.7</text>
+<line x1="778.4" y1="130.0" x2="778.4" y2="346.0" class="grid"/>
+<text x="778.4" y="380.0" font-size="10.5" class="t2" text-anchor="middle" >0.8</text>
+<line x1="829.2" y1="130.0" x2="829.2" y2="346.0" class="grid"/>
+<text x="829.2" y="380.0" font-size="10.5" class="t2" text-anchor="middle" >0.9</text>
+<line x1="880.0" y1="130.0" x2="880.0" y2="346.0" class="grid"/>
+<text x="880.0" y="380.0" font-size="10.5" class="t2" text-anchor="middle" >1.0</text>
+<text x="916.0" y="128.0" font-size="10.5" class="t2" text-anchor="middle" >하이브리드</text>
+<text x="500.0" y="148.0" font-size="12" class="t b" text-anchor="start" >1단어</text>
+<text x="500.0" y="164.0" font-size="10.5" class="t2" text-anchor="start" >kafka</text>
+<line x1="786.3" y1="150.0" x2="842.8" y2="150.0" class="axis"/>
+<circle cx="786.3" cy="150.0" r="5.5" class="f-aqua ring"/>
+<circle cx="839.4" cy="150.0" r="5.5" class="f-orange ring"/>
+<circle cx="842.8" cy="150.0" r="5.5" class="f-blue ring"/>
+<text x="916.0" y="154.0" font-size="12" class="t sb" text-anchor="middle" >.920</text>
+<text x="500.0" y="192.0" font-size="12" class="t b" text-anchor="start" >2단어</text>
+<text x="500.0" y="208.0" font-size="10.5" class="t2" text-anchor="start" >spring boot</text>
+<line x1="765.1" y1="194.0" x2="835.7" y2="194.0" class="axis"/>
+<circle cx="818.9" cy="194.0" r="5.5" class="f-aqua ring"/>
+<circle cx="835.7" cy="194.0" r="5.5" class="f-orange ring"/>
+<circle cx="765.1" cy="194.0" r="5.5" class="f-blue ring"/>
+<text x="916.0" y="198.0" font-size="12" class="t sb" text-anchor="middle" >.913</text>
+<text x="500.0" y="236.0" font-size="12" class="t b" text-anchor="start" >3단어+</text>
+<text x="500.0" y="252.0" font-size="10.5" class="t2" text-anchor="start" >mysql 인덱스 설계</text>
+<line x1="714.7" y1="238.0" x2="840.5" y2="238.0" class="axis"/>
+<circle cx="809.8" cy="238.0" r="5.5" class="f-aqua ring"/>
+<circle cx="840.5" cy="238.0" r="5.5" class="f-orange ring"/>
+<circle cx="714.7" cy="238.0" r="5.5" class="f-blue ring"/>
+<text x="916.0" y="242.0" font-size="12" class="t sb" text-anchor="middle" >.922</text>
+<text x="500.0" y="280.0" font-size="12" class="t b" text-anchor="start" >구체적 질문</text>
+<text x="500.0" y="296.0" font-size="10.5" class="t2" text-anchor="start" >4–7단어 자연어</text>
+<line x1="676.7" y1="282.0" x2="789.4" y2="282.0" class="axis"/>
+<circle cx="771.5" cy="282.0" r="5.5" class="f-aqua ring"/>
+<circle cx="789.4" cy="282.0" r="5.5" class="f-orange ring"/>
+<circle cx="676.7" cy="282.0" r="5.5" class="f-blue ring"/>
+<text x="916.0" y="286.0" font-size="12" class="t sb" text-anchor="middle" >.822</text>
+<text x="500.0" y="324.0" font-size="12" class="t b" text-anchor="start" >기업 지목</text>
+<text x="500.0" y="340.0" font-size="10.5" class="t2" text-anchor="start" >토스 장애 대응 사례</text>
+<line x1="650.4" y1="326.0" x2="717.2" y2="326.0" class="axis"/>
+<circle cx="686.1" cy="326.0" r="5.5" class="f-aqua ring"/>
+<circle cx="717.2" cy="326.0" r="5.5" class="f-orange ring"/>
+<circle cx="650.4" cy="326.0" r="5.5" class="f-blue ring"/>
+<text x="916.0" y="330.0" font-size="12" class="t sb" text-anchor="middle" >.680</text>
+<text x="28.0" y="412.0" font-size="11.5" class="t" text-anchor="start" >하이브리드 − BM25 = NDCG +0.147 (95% CI +0.090 ~ +0.206) · 하이브리드 − 벡터 = +0.059 (95% CI +0.030 ~ +0.089)</text>
+<text x="28.0" y="432.0" font-size="11.5" class="t2" text-anchor="start" >1단어 검색은 BM25가 가장 높다 → 짧은 검색어일수록 BM25 가중치를 높이는 근거. 질문이 길수록 BM25 단독은 급락한다.</text>
+<text x="28.0" y="452.0" font-size="11" class="t2" text-anchor="start" >판정 모델 Claude Sonnet 4.6 · 재판정 일치 κ 0.95 · 사람 앵커 κ 0.31 (GPT-4o 문헌값 0.31 수준) · *Recall은 판정 풀 기준</text></svg>

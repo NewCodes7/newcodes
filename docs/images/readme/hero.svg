@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d"><title id="t">NewCodes — 기업 기술 블로그 큐레이션</title><desc id="d">72개 기업, 기술 블로그 글 19,001개, 유튜브 영상 4,451개를 모아 하이브리드 검색과 RAG 답변으로 제공한다. 크롤링, 형태소 분석, 색인, 하이브리드 검색, AI 답변 순서로 데이터가 흐른다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
+.bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.panel0{fill:var(--panel)}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)}
+.b{font-weight:700} .sb{font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.ln{stroke:var(--ink2);stroke-width:1.5;fill:none}
+.lnd{stroke:var(--ink2);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.ah{fill:var(--ink2)}
+.nofill{fill:none}
+.f-blue{fill:var(--blue)}
+.s-blue{stroke:var(--blue)}
+.tint-blue{fill:var(--blue);fill-opacity:.10;stroke:var(--blue);stroke-width:1.5}
+.wash-blue{fill:var(--blue);fill-opacity:.07}
+.ln-blue{stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-blue{stroke:var(--blue);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-blue{fill:var(--blue)}
+.f-orange{fill:var(--orange)}
+.s-orange{stroke:var(--orange)}
+.tint-orange{fill:var(--orange);fill-opacity:.10;stroke:var(--orange);stroke-width:1.5}
+.wash-orange{fill:var(--orange);fill-opacity:.07}
+.ln-orange{stroke:var(--orange);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-orange{stroke:var(--orange);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-orange{fill:var(--orange)}
+.f-aqua{fill:var(--aqua)}
+.s-aqua{stroke:var(--aqua)}
+.tint-aqua{fill:var(--aqua);fill-opacity:.10;stroke:var(--aqua);stroke-width:1.5}
+.wash-aqua{fill:var(--aqua);fill-opacity:.07}
+.ln-aqua{stroke:var(--aqua);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-aqua{stroke:var(--aqua);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-aqua{fill:var(--aqua)}
+.f-violet{fill:var(--violet)}
+.s-violet{stroke:var(--violet)}
+.tint-violet{fill:var(--violet);fill-opacity:.10;stroke:var(--violet);stroke-width:1.5}
+.wash-violet{fill:var(--violet);fill-opacity:.07}
+.ln-violet{stroke:var(--violet);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-violet{stroke:var(--violet);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-violet{fill:var(--violet)}
+.f-red{fill:var(--red)}
+.s-red{stroke:var(--red)}
+.tint-red{fill:var(--red);fill-opacity:.10;stroke:var(--red);stroke-width:1.5}
+.wash-red{fill:var(--red);fill-opacity:.07}
+.ln-red{stroke:var(--red);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-red{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-red{fill:var(--red)}
+.f-green{fill:var(--green)}
+.s-green{stroke:var(--green)}
+.tint-green{fill:var(--green);fill-opacity:.10;stroke:var(--green);stroke-width:1.5}
+.wash-green{fill:var(--green);fill-opacity:.07}
+.ln-green{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-green{stroke:var(--green);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-green{fill:var(--green)}
+.f-gray{fill:var(--gray)}
+.s-gray{stroke:var(--gray)}
+.tint-gray{fill:var(--gray);fill-opacity:.10;stroke:var(--gray);stroke-width:1.5}
+.wash-gray{fill:var(--gray);fill-opacity:.07}
+.ln-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-gray{fill:var(--gray)}
+.ring{stroke:var(--bg);stroke-width:2}
+.wt{fill:#ffffff}</style><defs><marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs><rect x="0.5" y="0.5" width="959.0" height="299.0" rx="14" class="bg" />
+<rect x="36.0" y="32.0" width="195.0" height="22.0" rx="11.0" class="tint-blue" />
+<text x="133.5" y="47.3" font-size="12" class="t sb" text-anchor="middle" >기업 기술 블로그 · 유튜브 큐레이션</text>
+<text x="36.0" y="104.0" font-size="48" class="t b" text-anchor="start" >NewCodes</text>
+<text x="38.0" y="136.0" font-size="16" class="t2" text-anchor="start" >흩어진 기업 기술 콘텐츠를 한곳에 모아,</text>
+<text x="38.0" y="160.0" font-size="16" class="t2" text-anchor="start" >하이브리드 검색으로 찾고 RAG로 답합니다.</text>
+<rect x="486.0" y="28.0" width="212.0" height="64.0" rx="10" class="panel" />
+<text x="502.0" y="66.0" font-size="26" class="t b" text-anchor="start" >72</text>
+<text x="544.2" y="65.0" font-size="13" class="t2" text-anchor="start" >기업</text>
+<rect x="708.0" y="28.0" width="212.0" height="64.0" rx="10" class="panel" />
+<text x="724.0" y="66.0" font-size="26" class="t b" text-anchor="start" >19,001</text>
+<text x="822.4" y="65.0" font-size="13" class="t2" text-anchor="start" >기술 블로그 글</text>
+<rect x="486.0" y="102.0" width="212.0" height="64.0" rx="10" class="panel" />
+<text x="502.0" y="140.0" font-size="26" class="t b" text-anchor="start" >4,451</text>
+<text x="584.3" y="139.0" font-size="13" class="t2" text-anchor="start" >유튜브 영상</text>
+<rect x="708.0" y="102.0" width="212.0" height="64.0" rx="10" class="panel" />
+<text x="724.0" y="140.0" font-size="26" class="t b" text-anchor="start" >15.5만</text>
+<text x="814.1" y="139.0" font-size="13" class="t2" text-anchor="start" >임베딩 청크</text>
+<text x="924.0" y="182.0" font-size="11" class="t2" text-anchor="end" >2026-09 기준</text>
+<rect x="36.0" y="206.0" width="164.0" height="64.0" rx="10" class="tint-gray" />
+<text x="118.0" y="233.5" font-size="14" class="t b" text-anchor="middle" >크롤링</text>
+<text x="118.0" y="251.4" font-size="11.5" class="t2" text-anchor="middle" >매일 04:00 · robots.txt</text>
+<line x1="203.0" y1="238.0" x2="222.0" y2="238.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="225.0" y="206.0" width="164.0" height="64.0" rx="10" class="tint-gray" />
+<text x="307.0" y="233.5" font-size="14" class="t b" text-anchor="middle" >형태소 분석</text>
+<text x="307.0" y="251.4" font-size="11.5" class="t2" text-anchor="middle" >Lucene Nori + 영어</text>
+<line x1="392.0" y1="238.0" x2="411.0" y2="238.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="414.0" y="206.0" width="164.0" height="64.0" rx="10" class="tint-aqua" />
+<text x="496.0" y="233.5" font-size="14" class="t b" text-anchor="middle" >색인</text>
+<text x="496.0" y="251.4" font-size="11.5" class="t2" text-anchor="middle" >BM25 · Clova 임베딩</text>
+<line x1="581.0" y1="238.0" x2="600.0" y2="238.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="603.0" y="206.0" width="164.0" height="64.0" rx="10" class="tint-blue" />
+<text x="685.0" y="233.5" font-size="14" class="t b" text-anchor="middle" >하이브리드 검색</text>
+<text x="685.0" y="251.4" font-size="11.5" class="t2" text-anchor="middle" >BM25 ∥ Vector → NSF</text>
+<line x1="770.0" y1="238.0" x2="789.0" y2="238.0" class="ln" marker-end="url(#ah-ink)"/>
+<rect x="792.0" y="206.0" width="164.0" height="64.0" rx="10" class="tint-violet" />
+<text x="874.0" y="233.5" font-size="14" class="t b" text-anchor="middle" >AI 답변 (RAG)</text>
+<text x="874.0" y="251.4" font-size="11.5" class="t2" text-anchor="middle" >근거 인용 · SSE 스트리밍</text></svg>

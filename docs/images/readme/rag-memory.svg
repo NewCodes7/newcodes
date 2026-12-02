@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 348" width="960" height="348" role="img" aria-labelledby="t d"><title id="t">RAG 스트림당 메모리 — SDK 디코더 버퍼</title><desc id="d">AWS SDK 이벤트스트림 디코더가 스트림마다 2MiB 버퍼를 잡고 있었다. 초기 용량을 32KiB로 바꾸자 스트림당 힙 3.60MB에서 1.87MB, live set 342MB에서 250MB, committed 힙 498MB에서 310MB로 줄고 스왑 아웃이 사라졌다. 힙이 버티는 동시 스트림이 약 90에서 약 180으로 늘었다.</desc><style>svg{--bg:#ffffff; --panel:#f6f8fa; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --grid:#eaeef2; --axis:#c2c8d0; --blue:#257de0; --orange:#f47230; --aqua:#00b894; --violet:#6a4ce2; --red:#dc3c3d; --green:#008a17; --gray:#8c959f; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;}
+@media (prefers-color-scheme: dark){svg{--bg:#0d1117; --panel:#161b22; --border:#30363d; --ink:#e6edf3; --ink2:#9198a1; --grid:#262c36; --axis:#484f58; --blue:#338ced; --orange:#e76624; --aqua:#00a888; --violet:#9887ef; --red:#eb6263; --green:#0aac23; --gray:#6e7681;}}
+.bg{fill:var(--bg);stroke:var(--border);stroke-width:1}
+.panel{fill:var(--panel);stroke:var(--border);stroke-width:1}
+.panel0{fill:var(--panel)}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)}
+.b{font-weight:700} .sb{font-weight:600}
+.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.ln{stroke:var(--ink2);stroke-width:1.5;fill:none}
+.lnd{stroke:var(--ink2);stroke-width:1.5;fill:none;stroke-dasharray:4 4}
+.ah{fill:var(--ink2)}
+.nofill{fill:none}
+.f-blue{fill:var(--blue)}
+.s-blue{stroke:var(--blue)}
+.tint-blue{fill:var(--blue);fill-opacity:.10;stroke:var(--blue);stroke-width:1.5}
+.wash-blue{fill:var(--blue);fill-opacity:.07}
+.ln-blue{stroke:var(--blue);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-blue{stroke:var(--blue);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-blue{fill:var(--blue)}
+.f-orange{fill:var(--orange)}
+.s-orange{stroke:var(--orange)}
+.tint-orange{fill:var(--orange);fill-opacity:.10;stroke:var(--orange);stroke-width:1.5}
+.wash-orange{fill:var(--orange);fill-opacity:.07}
+.ln-orange{stroke:var(--orange);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-orange{stroke:var(--orange);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-orange{fill:var(--orange)}
+.f-aqua{fill:var(--aqua)}
+.s-aqua{stroke:var(--aqua)}
+.tint-aqua{fill:var(--aqua);fill-opacity:.10;stroke:var(--aqua);stroke-width:1.5}
+.wash-aqua{fill:var(--aqua);fill-opacity:.07}
+.ln-aqua{stroke:var(--aqua);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-aqua{stroke:var(--aqua);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-aqua{fill:var(--aqua)}
+.f-violet{fill:var(--violet)}
+.s-violet{stroke:var(--violet)}
+.tint-violet{fill:var(--violet);fill-opacity:.10;stroke:var(--violet);stroke-width:1.5}
+.wash-violet{fill:var(--violet);fill-opacity:.07}
+.ln-violet{stroke:var(--violet);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-violet{stroke:var(--violet);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-violet{fill:var(--violet)}
+.f-red{fill:var(--red)}
+.s-red{stroke:var(--red)}
+.tint-red{fill:var(--red);fill-opacity:.10;stroke:var(--red);stroke-width:1.5}
+.wash-red{fill:var(--red);fill-opacity:.07}
+.ln-red{stroke:var(--red);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-red{stroke:var(--red);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-red{fill:var(--red)}
+.f-green{fill:var(--green)}
+.s-green{stroke:var(--green)}
+.tint-green{fill:var(--green);fill-opacity:.10;stroke:var(--green);stroke-width:1.5}
+.wash-green{fill:var(--green);fill-opacity:.07}
+.ln-green{stroke:var(--green);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-green{stroke:var(--green);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-green{fill:var(--green)}
+.f-gray{fill:var(--gray)}
+.s-gray{stroke:var(--gray)}
+.tint-gray{fill:var(--gray);fill-opacity:.10;stroke:var(--gray);stroke-width:1.5}
+.wash-gray{fill:var(--gray);fill-opacity:.07}
+.ln-gray{stroke:var(--gray);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lnd-gray{stroke:var(--gray);stroke-width:1.5;fill:none;stroke-dasharray:5 4}
+.ah-gray{fill:var(--gray)}
+.ring{stroke:var(--bg);stroke-width:2}
+.wt{fill:#ffffff}</style><defs></defs><rect x="0.5" y="0.5" width="959.0" height="347.0" rx="14" class="bg" />
+<text x="28.0" y="40.0" font-size="19" class="t b" text-anchor="start" >스트림당 메모리 −48% — 6바이트 청크에 2MiB 버퍼</text>
+<text x="28.0" y="62.0" font-size="13" class="t2" text-anchor="start" >JFR로 찾고 클래스패스 섀도잉으로 고쳤다 · VU45 × 20분 A/B (2026-08-28)</text>
+<rect x="160.0" y="88.0" width="26.0" height="10.0" rx="2" class="panel0" style="fill:var(--grid)"/>
+<text x="192.0" y="97.0" font-size="11.5" class="t2" text-anchor="start" >수정 전</text>
+<rect x="256.0" y="88.0" width="26.0" height="10.0" rx="2" class="f-violet" />
+<text x="288.0" y="97.0" font-size="11.5" class="t2" text-anchor="start" >수정 후</text>
+<text x="28.0" y="127.0" font-size="12" class="t" text-anchor="start" >스트림당 힙</text>
+<rect x="160" y="117" width="250" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M160.0,117.0 H285.9 Q289.9,117.0 289.9,121.0 V125.0 Q289.9,129.0 285.9,129.0 H160.0 Z" class="f-violet"/>
+<text x="422.0" y="127.0" font-size="11.5" class="t" text-anchor="start" >3.60 → 1.87 MB</text>
+<text x="422.0" y="143.0" font-size="11" class="t2 sb" text-anchor="start" >−48%</text>
+<text x="28.0" y="171.0" font-size="12" class="t" text-anchor="start" >Live set (VU45)</text>
+<rect x="160" y="161" width="250" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M160.0,161.0 H338.7 Q342.7,161.0 342.7,165.0 V169.0 Q342.7,173.0 338.7,173.0 H160.0 Z" class="f-violet"/>
+<text x="422.0" y="171.0" font-size="11.5" class="t" text-anchor="start" >342 → 250 MB</text>
+<text x="422.0" y="187.0" font-size="11" class="t2 sb" text-anchor="start" >−27%</text>
+<text x="28.0" y="215.0" font-size="12" class="t" text-anchor="start" >Committed 힙</text>
+<rect x="160" y="205" width="250" height="12" rx="3" style="fill:var(--grid)"/>
+<path d="M160.0,205.0 H311.6 Q315.6,205.0 315.6,209.0 V213.0 Q315.6,217.0 311.6,217.0 H160.0 Z" class="f-violet"/>
+<text x="422.0" y="215.0" font-size="11.5" class="t" text-anchor="start" >498 → 310 MB</text>
+<text x="422.0" y="231.0" font-size="11" class="t2 sb" text-anchor="start" >−38%</text>
+<text x="28.0" y="259.0" font-size="12" class="t" text-anchor="start" >스왑 아웃</text>
+<rect x="160" y="249" width="250" height="12" rx="3" style="fill:var(--grid)"/>
+<text x="422.0" y="259.0" font-size="11.5" class="t" text-anchor="start" >523 → 0 pages/s</text>
+<text x="422.0" y="275.0" font-size="11" class="t2 sb" text-anchor="start" >사라짐</text>
+<rect x="552.0" y="90.0" width="36.2" height="20.0" rx="10.0" class="tint-violet" />
+<text x="570.1" y="104.0" font-size="11" class="t sb" text-anchor="middle" >발견</text>
+<text x="602.0" y="104.0" font-size="12" class="t sb" text-anchor="start" >45스트림에 byte[2,097,152] 배열 41개 (JFR)</text>
+<text x="602.0" y="122.0" font-size="11" class="t2" text-anchor="start" >mock 청크 평균 6바이트</text>
+<rect x="552.0" y="150.0" width="36.2" height="20.0" rx="10.0" class="tint-violet" />
+<text x="570.1" y="164.0" font-size="11" class="t sb" text-anchor="middle" >원인</text>
+<text x="602.0" y="164.0" font-size="12" class="t sb" text-anchor="start" >MessageDecoder 초기 용량 2MiB 하드코딩</text>
+<text x="602.0" y="182.0" font-size="11" class="t2" text-anchor="start" >상한이 아니다 — 큰 메시지는 feed()가 재할당</text>
+<rect x="552.0" y="210.0" width="36.2" height="20.0" rx="10.0" class="tint-violet" />
+<text x="570.1" y="224.0" font-size="11" class="t sb" text-anchor="middle" >조치</text>
+<text x="602.0" y="224.0" font-size="12" class="t sb" text-anchor="start" >같은 패키지 클래스로 섀도잉 → 32KiB</text>
+<text x="602.0" y="242.0" font-size="11" class="t2" text-anchor="start" >설정 훅 없음 · 최신 1.0.1에도 동일</text>
+<rect x="552.0" y="270.0" width="36.2" height="20.0" rx="10.0" class="tint-violet" />
+<text x="570.1" y="284.0" font-size="11" class="t sb" text-anchor="middle" >결과</text>
+<text x="602.0" y="284.0" font-size="12" class="t sb" text-anchor="start" >힙이 버티는 동시 스트림 ~90 → ~180</text>
+<text x="602.0" y="302.0" font-size="11" class="t2" text-anchor="start" >처리량·첫 토큰 지연 회귀 없음</text>
+<text x="28.0" y="326.0" font-size="11" class="t2" text-anchor="start" >이 2배가 동시성 상한을 90까지 올릴 수 있었던 전제다 — 상한 90 × 스트림당 1.31MB(가상 스레드 기준 재측정) + 기본 166MB = 284MB &lt; 힙 512MB</text></svg>
