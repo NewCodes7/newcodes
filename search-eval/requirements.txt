@@ -1,0 +1,5 @@
+# judge.py 로 새 판정을 돌릴 때만 필요하다(AWS Bedrock 경유 Claude 호출 + 구조화 출력).
+# 나머지 스크립트와 테스트(python3 -m unittest discover -s search-eval -p 'test_*.py')는 표준 라이브러리만 쓴다.
+# 작성 환경: Python 3.14.4 (설계 문서 §7-2). 3.13 에서도 테스트·오프라인 재현이 통과한다.
+anthropic==1.0.0
+pydantic==2.13.4
