@@ -17,7 +17,7 @@
 import io, json, os, re
 from collections import Counter, defaultdict
 
-RUN_ID = os.environ.get("RUN_ID", "2026-08-22b")
+RUN_ID = os.environ.get("RUN_ID", "2026-08-22c")
 BASE = os.path.join("search-eval", "runs", RUN_ID)
 DELTA_MAX, KAPPA_MIN = 0.15, 0.70
 

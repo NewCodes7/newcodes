@@ -23,7 +23,7 @@
 import json, io, os, re, csv, math, hashlib, sys
 from collections import defaultdict, Counter
 
-RUN_ID = os.environ.get("RUN_ID", "2026-08-22b")
+RUN_ID = os.environ.get("RUN_ID", "2026-08-22c")
 BASE = os.path.join("search-eval", "runs", RUN_ID)
 
 RRF_K = 60
