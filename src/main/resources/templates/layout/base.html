@@ -32,6 +32,7 @@
     
     <link rel="stylesheet" type="text/css" th:href="@{/css/base.css}">
     <link rel="stylesheet" type="text/css" th:href="@{/css/service-notice.css}">
+    <link rel="stylesheet" type="text/css" th:href="@{/css/service-end-dialog.css}">
 
     <!-- favicon -->
     <link rel="apple-touch-icon" sizes="57x57" href="https://d1g8228yawhpnq.cloudfront.net/favicons/apple-icon-57x57.png">
@@ -427,7 +428,19 @@
     </div>
 
     <!-- Bootstrap JS -->
+    <!-- 서비스 종료 안내 창 (serviceEndDialog.js가 브라우저마다 한 번만 띄운다) -->
+    <dialog id="serviceEndDialog" class="service-end-dialog" aria-labelledby="serviceEndDialogTitle" data-nosnippet>
+        <h2 id="serviceEndDialogTitle">NewCodes 서비스를 종료합니다</h2>
+        <p>2025년 5월부터 군대에서 시작해 운영했던 사이트를 이제 마치니 기분이 이상하군요 ㅎㅎ 저는 12월 9일 제대를 했고 운이 좋게도 1월 11일부터 인턴을 하게 됐습니다.</p>
+        <p>2025년 8월에 공개한 NewCodes는 <strong>2027년 1월 8일</strong>에 새 글 수집을 마칩니다. 그동안 모은 기업 기술 블로그 글은 종료 후에도 이곳에서 계속 찾아보실 수 있습니다.</p>
+        <p>AI 답변, 로그인, 좋아요 기능은 1월 8일까지만 제공합니다. 그동안 이용해 주셔서 정말 감사합니다.</p>
+        <form method="dialog">
+            <button type="submit" class="service-end-dialog-close">확인</button>
+        </form>
+    </dialog>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script th:src="@{/js/serviceEndDialog.js}"></script>
 
     <!-- 아티클 유입경로(referral) 추적 공통 모듈 -->
     <script th:src="@{/js/referralTracker.js}"></script>

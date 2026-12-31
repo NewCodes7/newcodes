@@ -1,0 +1,59 @@
+/* 서비스 종료 안내 창. css/js는 브라우저에 1일 캐시되므로(nginx expires 1d) 이미 배포한 service-notice.css에 더하지 않고 파일을 나눴다. */
+.service-end-dialog {
+    width: min(540px, calc(100vw - 32px));
+    max-height: calc(100vh - 32px);
+    max-height: calc(100dvh - 32px);
+    margin: auto;
+    padding: 30px 30px 24px;
+    overflow-y: auto;
+    border: 0;
+    border-radius: 18px;
+    background: #fff;
+    color: var(--text-dark, #2C3E50);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+    line-height: 1.7;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+.service-end-dialog::backdrop {
+    background: rgba(20, 30, 40, 0.5);
+}
+
+.service-end-dialog h2 {
+    margin: 0 0 16px;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.service-end-dialog p {
+    margin: 0 0 14px;
+    font-size: 0.98rem;
+}
+
+.service-end-dialog-close {
+    display: block;
+    width: 100%;
+    margin-top: 22px;
+    padding: 12px;
+    border: 0;
+    border-radius: 12px;
+    background: #007A3D;
+    color: #fff;
+    font-weight: 700;
+}
+
+.service-end-dialog-close:hover {
+    background: #00632F;
+}
+
+.service-end-dialog-close:focus-visible {
+    outline: 3px solid #1DD875;
+    outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+    .service-end-dialog {
+        padding: 24px 20px 20px;
+    }
+}
