@@ -1,0 +1,19 @@
+/* 서비스 종료 예고 배너. base.css는 브라우저에 1일 캐시되므로(nginx expires 1d) 재방문자에게도 바로 적용되도록 파일을 나눴다. */
+.service-notice {
+    flex-shrink: 0;
+    background: #FFF8E1;
+    border-bottom: 1px solid #F0D98A;
+    color: #5C4300;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    word-break: keep-all;
+}
+
+.service-notice .container {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.service-notice p {
+    margin: 0;
+}
