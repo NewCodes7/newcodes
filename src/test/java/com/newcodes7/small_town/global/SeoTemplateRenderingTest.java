@@ -99,6 +99,7 @@ class SeoTemplateRenderingTest {
         assertThat(html).doesNotContain("related-articles-loading");
         assertThat(html).contains("href=\"/about\"");                     // 푸터 서비스 소개 링크
         assertThat(html).containsOnlyOnce("class=\"service-notice\"");   // 레이아웃 공통 종료 예고 배너
+        assertThat(html).containsOnlyOnce("id=\"serviceEndDialog\"");      // 레이아웃 공통 종료 안내 창
         assertThat(html).containsOnlyOnce("<meta name=\"naver-site-verification\" content=\"0c8fb0012e725e294de5560f56fb2e1ca2ecaee3\"");
         assertJsonLdParses(html);
         assertThat(html).containsPattern("\"datePublished\":\\s*\"2026-07-22T10:09:20\\+09:00\"");
